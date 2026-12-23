@@ -2,6 +2,8 @@
 
 Локальная платформа для самообучения embedded: 114 уроков, проекты, интерактивы, карточки и требования вакансий с DOU. Работает без сети.
 
+Сайт: https://dmytro-demianov.github.io/embedded-academy/ — обновляется после каждого пуша в `main` (`.github/workflows/pages.yml`).
+
 ```bash
 npm install      # один раз
 npm run build    # собирает dist/index.html — открывается двойным кликом
