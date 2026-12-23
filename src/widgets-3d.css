@@ -1,0 +1,17 @@
+/* 3D: сцена three.js, подписи — обычный HTML поверх canvas */
+.w3-stage { position: relative; min-width: 0; height: clamp(280px, 56vw, 420px); overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.w3-stage:active { cursor: grabbing; }
+.w3-stage canvas { position: absolute; inset: 0; display: block; }
+.w3-lb { position: absolute; left: 0; top: 0; padding: 0 4px; font-size: 13px; font-weight: 600; line-height: 1.35; white-space: nowrap; color: var(--text); background: color-mix(in srgb, var(--card) 82%, transparent); border-radius: 4px; pointer-events: none; }
+.w3-lb[data-c=bad] { color: var(--bad); }
+.w3-lb[data-c=ok] { color: var(--ok); }
+.w3-lb[data-c=accent] { color: var(--accent); }
+.w3-lb[data-c=warn] { color: var(--warn); }
+.w3-lb[data-c=muted] { color: var(--muted); font-weight: 400; }
+.w3-off { height: auto; padding: 12px; touch-action: auto; cursor: auto; }
+.w3-off svg { margin: 0 auto; }
+.w3-off p { margin: 0 0 8px; font-size: 14px; }
+.w3-num td:not(:first-child), .w3-num th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.w3-steps td, .w3-steps th { text-align: center; }
+.w3-plus { color: var(--bad); font-weight: 700; }
+.w3-minus { color: var(--accent); font-weight: 700; }

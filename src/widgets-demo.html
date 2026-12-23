@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Проверка интерактивов</title>
+<link rel="icon" href="data:,">
+<!-- Открывать через http: python3 -m http.server -d src. Переменные ниже — запас, рабочие задаёт style.css. -->
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1b2430; --muted:#5c6776; --line:#d5dae1; --accent:#0b6bcb; --accent-soft:#e3effb; --ok:#19783c; --warn:#9a5b00; --bad:#c02a2a; --mono:ui-monospace,Menlo,monospace; }
+  [data-theme=dark] { --bg:#12161c; --card:#1b2129; --text:#e6eaf0; --muted:#9aa6b5; --line:#38424f; --accent:#5fa8f5; --accent-soft:#1c3550; --ok:#5cc987; --warn:#e0a344; --bad:#f07f7f; }
+  body { margin:0; padding:16px; font:16px/1.5 system-ui; background:var(--bg); color:var(--text); }
+  main { display:grid; grid-template-columns:minmax(0,760px); justify-content:center; gap:20px; }
+  section { min-width:0; padding:16px; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  h2 { margin:0 0 4px; font-size:20px; } section > p { margin:0 0 14px; color:var(--muted); }
+</style>
+<link rel="stylesheet" href="widgets.css">
+<main><button id="theme">Сменить тему</button></main>
+<script type="module">
+  import { widgets } from './widgets.js';
+  document.querySelector('#theme').onclick = () => { const d = document.documentElement.dataset; d.theme = d.theme === 'dark' ? '' : 'dark'; };
+  for (const [id, w] of Object.entries(widgets)) {
+    const sec = document.createElement('section'), h = document.createElement('h2'), p = document.createElement('p'), box = document.createElement('div');
+    sec.dataset.w = id; h.textContent = w.title; p.textContent = w.about;
+    sec.append(h, p, box);
+    document.querySelector('main').append(sec);
+    w.mount(box);
+  }
+</script>

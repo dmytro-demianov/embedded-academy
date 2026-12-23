@@ -1,0 +1,1294 @@
+[
+ {
+  "title": "Making Embedded Systems, 2-е издание",
+  "author": "Elecia White",
+  "kind": "book",
+  "lang": "en",
+  "level": "начальный",
+  "free": false,
+  "url": "https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/",
+  "why": "Лучшая первая книга для программиста: архитектура прошивки, периферия, автоматы, отладка, питание. Электронику объясняет по ходу дела.",
+  "modules": [
+   "start",
+   "mcu",
+   "bus",
+   "debug"
+  ],
+  "start": true
+ },
+ {
+  "title": "Modern Embedded Systems Programming",
+  "author": "Miro Samek, Quantum Leaps",
+  "kind": "video",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.state-machine.com/video-course",
+  "why": "Видеокурс на Cortex-M с самого низа: регистры, стек, прерывания, затем своя маленькая RTOS и автоматы. Смотреть параллельно модулям C и «Микроконтроллер».",
+  "modules": [
+   "c",
+   "mcu",
+   "rtos"
+  ],
+  "start": true
+ },
+ {
+  "title": "A bare metal programming guide",
+  "author": "Sergey Lyubka (cpq)",
+  "kind": "course",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://github.com/cpq/bare-metal-programming-guide",
+  "why": "Прошивка STM32 без библиотек: от таблицы векторов до UART и веб-сервера. Короткие файлы, которые можно прочесть целиком.",
+  "modules": [
+   "c",
+   "mcu"
+  ],
+  "start": true
+ },
+ {
+  "title": "Beej's Guide to C Programming",
+  "author": "Brian «Beej» Hall",
+  "kind": "book",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://beej.us/guide/bgc/",
+  "why": "C с нуля для тех, кто уже программирует. Живой язык, много примеров, удобно читать кусками.",
+  "modules": [
+   "c"
+  ],
+  "start": true
+ },
+ {
+  "title": "Wokwi",
+  "author": "CodeMagic",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://wokwi.com/",
+  "why": "Симулятор плат и деталей в браузере. Первые проекты без покупок и страха сжечь плату.",
+  "modules": [
+   "start",
+   "mcu",
+   "bus"
+  ],
+  "start": true
+ },
+ {
+  "title": "Lessons In Electric Circuits",
+  "author": "Tony R. Kuphaldt",
+  "kind": "book",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://ibiblio.org/kuphaldt/electricCircuits/",
+  "why": "Бесплатный учебник по электричеству. Нужен первый том (постоянный ток) и главы о диодах и транзисторах.",
+  "modules": [
+   "elec"
+  ],
+  "start": true
+ },
+ {
+  "title": "RM0390: STM32F446 Reference Manual",
+  "author": "STMicroelectronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.st.com/resource/en/reference_manual/rm0390-stm32f446xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+  "why": "Главный документ по базовой плате: все регистры и режимы периферии. Читать по одной главе под задачу.",
+  "modules": [
+   "mcu",
+   "bus"
+  ]
+ },
+ {
+  "title": "STM32F446RE Datasheet",
+  "author": "STMicroelectronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.st.com/resource/en/datasheet/stm32f446re.pdf",
+  "why": "Выводы, альтернативные функции, токи, времена стирания flash.",
+  "modules": [
+   "elec",
+   "mcu"
+  ]
+ },
+ {
+  "title": "UM1724: платы Nucleo-64",
+  "author": "STMicroelectronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.st.com/resource/en/user_manual/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf",
+  "why": "Разъёмы, перемычки и питание вашей платы. Держать открытым при каждом подключении.",
+  "modules": [
+   "start",
+   "mcu"
+  ]
+ },
+ {
+  "title": "PM0214: Cortex-M4 Programming Manual",
+  "author": "STMicroelectronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.st.com/resource/en/programming_manual/pm0214-stm32-cortexm4-mcus-and-mpus-programming-manual-stmicroelectronics.pdf",
+  "why": "Ядро со стороны программиста: исключения, NVIC, SysTick, регистры ошибок.",
+  "modules": [
+   "mcu",
+   "debug"
+  ]
+ },
+ {
+  "title": "AN2606: встроенный загрузчик STM32",
+  "author": "STMicroelectronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.st.com/resource/en/application_note/an2606-stm32-microcontroller-system-memory-boot-mode-stmicroelectronics.pdf",
+  "why": "Какие интерфейсы и выводы слушает заводской загрузчик каждой микросхемы.",
+  "modules": [
+   "mcu",
+   "iot"
+  ]
+ },
+ {
+  "title": "STM32CubeF4",
+  "author": "STMicroelectronics",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://github.com/STMicroelectronics/STM32CubeF4",
+  "why": "HAL, LL, заголовки CMSIS и примеры под семейство F4. Примеры полезны как образец инициализации.",
+  "modules": [
+   "mcu",
+   "bus"
+  ]
+ },
+ {
+  "title": "STM32CubeIDE 2.0: порядок работы",
+  "author": "STMicroelectronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://community.st.com/t5/stm32-mcus/stm32cubeide-2-0-0-workflow-tutorial/ta-p/864831",
+  "why": "Объясняет, что CubeMX с версии 2.0 ставится отдельно и как связать обе программы. Старые видео показывают прежний порядок.",
+  "modules": [
+   "start",
+   "mcu"
+  ]
+ },
+ {
+  "title": "ESP-IDF Programming Guide (ESP32-S3)",
+  "author": "Espressif",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/index.html",
+  "why": "Официальная документация второй платы курса. Начните с Get Started, потом читайте по разделам API.",
+  "modules": [
+   "iot",
+   "rtos"
+  ]
+ },
+ {
+  "title": "ESP32-S3-DevKitC-1",
+  "author": "Espressif",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html",
+  "why": "Распиновка, версии платы и занятые выводы.",
+  "modules": [
+   "start",
+   "iot"
+  ]
+ },
+ {
+  "title": "Примеры ESP-IDF",
+  "author": "Espressif",
+  "kind": "tool",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://github.com/espressif/esp-idf/tree/master/examples",
+  "why": "Рабочие проекты для Wi-Fi, BLE, OTA, датчиков. Новый проект удобно начинать с ближайшего примера.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "Wokwi Docs",
+  "author": "CodeMagic",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://docs.wokwi.com/",
+  "why": "Список деталей и чипов, формат схем, запуск из VS Code и CI.",
+  "modules": [
+   "start",
+   "debug"
+  ]
+ },
+ {
+  "title": "Renode",
+  "author": "Antmicro",
+  "kind": "tool",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://renode.readthedocs.io/en/latest/",
+  "why": "Эмулятор плат, который запускает готовый ELF. Пригоден для автоматических тестов прошивки без железа.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "Compiler Explorer",
+  "author": "Matt Godbolt",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://godbolt.org/",
+  "why": "Показывает ассемблер рядом с C и C++. Быстрый способ проверить, что сделал компилятор с `volatile` или шаблоном.",
+  "modules": [
+   "c",
+   "cpp"
+  ]
+ },
+ {
+  "title": "Interrupt",
+  "author": "Memfault, Nordic",
+  "kind": "community",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://interrupt.memfault.com/",
+  "why": "Блог практиков о прошивках: запуск, компоновщик, HardFault, загрузчики. Высокий уровень, конкретные примеры.",
+  "modules": [
+   "mcu",
+   "debug",
+   "iot"
+  ]
+ },
+ {
+  "title": "From Zero to main(): Bare metal C",
+  "author": "François Baldassari, Interrupt",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://interrupt.memfault.com/blog/zero-to-main-1",
+  "why": "Разбор того, что происходит от подачи питания до `main()`.",
+  "modules": [
+   "mcu",
+   "c"
+  ]
+ },
+ {
+  "title": "How to Write a Bootloader from Scratch",
+  "author": "Interrupt",
+  "kind": "doc",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://interrupt.memfault.com/blog/how-to-write-a-bootloader-from-scratch",
+  "why": "Хорошая опора для проекта со своим загрузчиком.",
+  "modules": [
+   "iot",
+   "mcu"
+  ]
+ },
+ {
+  "title": "Embedded Artistry",
+  "author": "Phillip Johnston",
+  "kind": "community",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://embeddedartistry.com/",
+  "why": "Статьи об архитектуре, процессах и качестве прошивок. Есть большой словарь терминов.",
+  "modules": [
+   "debug",
+   "cpp"
+  ]
+ },
+ {
+  "title": "The Ganssle Group",
+  "author": "Jack Ganssle",
+  "kind": "community",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.ganssle.com/",
+  "why": "Десятилетия опыта: дребезг кнопок, сторожевые таймеры, причины провалов проектов.",
+  "modules": [
+   "elec",
+   "mcu",
+   "debug"
+  ]
+ },
+ {
+  "title": "EmbeddedRelated",
+  "author": "EmbeddedRelated",
+  "kind": "community",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.embeddedrelated.com/",
+  "why": "Блоги и форум инженеров: сигналы, управление, микроконтроллеры.",
+  "modules": [
+   "mcu",
+   "ctrl"
+  ]
+ },
+ {
+  "title": "Better Embedded System Software (блог)",
+  "author": "Philip Koopman",
+  "kind": "community",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://betterembsw.blogspot.com/",
+  "why": "Надёжность и безопасность встраиваемых программ: разборы реальных отказов и чек-листы.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "Лекции по embedded и безопасности",
+  "author": "Philip Koopman, CMU",
+  "kind": "course",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://users.ece.cmu.edu/~koopman/lectures/",
+  "why": "Слайды и видео курса CMU: качество кода, стек, watchdog, CRC, анализ отказов.",
+  "modules": [
+   "debug",
+   "rtos"
+  ]
+ },
+ {
+  "title": "FreeRTOS Kernel Book",
+  "author": "FreeRTOS",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel-Book",
+  "why": "Официальная книга о задачах, очередях и прерываниях. Основной источник для модуля RTOS.",
+  "modules": [
+   "rtos"
+  ]
+ },
+ {
+  "title": "FreeRTOS Documentation",
+  "author": "FreeRTOS",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.freertos.org/Documentation/00-Overview",
+  "why": "Справочник по API и настройкам ядра.",
+  "modules": [
+   "rtos"
+  ]
+ },
+ {
+  "title": "Zephyr Documentation",
+  "author": "Zephyr Project",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://docs.zephyrproject.org/latest/",
+  "why": "Документация Zephyr. Полезнее всего Getting Started, devicetree и примеры.",
+  "modules": [
+   "rtos",
+   "iot"
+  ]
+ },
+ {
+  "title": "Nordic Developer Academy",
+  "author": "Nordic Semiconductor",
+  "kind": "course",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://academy.nordicsemi.com/",
+  "why": "Бесплатные курсы по Zephyr и BLE с упражнениями на платах nRF. Лучший вход в BLE.",
+  "modules": [
+   "rtos",
+   "iot"
+  ]
+ },
+ {
+  "title": "Embedded Systems — Shape The World",
+  "author": "J. Valvano, R. Yerraballi, UT Austin",
+  "kind": "course",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.edx.org/learn/embedded-systems/the-university-of-texas-at-austin-embedded-systems-shape-the-world-microcontroller-input-output",
+  "why": "Университетский курс о вводе-выводе на Cortex-M. Перед стартом проверьте на странице, открыт ли набор.",
+  "modules": [
+   "start",
+   "mcu"
+  ]
+ },
+ {
+  "title": "Embedded Systems with ARM Cortex-M Microcontrollers",
+  "author": "Yifeng Zhu",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": false,
+  "url": "https://web.eece.maine.edu/~zhu/book/",
+  "why": "Учебник на примере STM32: ассемблер, C и вся основная периферия. Есть открытые видео автора.",
+  "modules": [
+   "mcu",
+   "c"
+  ]
+ },
+ {
+  "title": "The Art of Electronics, 3-е издание",
+  "author": "P. Horowitz, W. Hill",
+  "kind": "book",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": false,
+  "url": "https://artofelectronics.net/",
+  "why": "Большой справочник по электронике. Не читать подряд, открывать под вопрос.",
+  "modules": [
+   "elec"
+  ]
+ },
+ {
+  "title": "Circuits and Electronics (6.002)",
+  "author": "MIT OpenCourseWare",
+  "kind": "course",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+  "why": "Университетская теория цепей, если захочется глубже модуля «Электроника».",
+  "modules": [
+   "elec"
+  ]
+ },
+ {
+  "title": "Falstad Circuit Simulator",
+  "author": "Paul Falstad",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.falstad.com/circuit/",
+  "why": "Симулятор схем в браузере: видно, как течёт ток и заряжается конденсатор.",
+  "modules": [
+   "elec"
+  ]
+ },
+ {
+  "title": "SparkFun: How to Use a Multimeter",
+  "author": "SparkFun",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all",
+  "why": "Измерение напряжения, тока и прозвонка в картинках.",
+  "modules": [
+   "elec"
+  ]
+ },
+ {
+  "title": "SparkFun: I2C",
+  "author": "SparkFun",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://learn.sparkfun.com/tutorials/i2c/all",
+  "why": "Понятное объяснение шины с временными диаграммами.",
+  "modules": [
+   "bus"
+  ]
+ },
+ {
+  "title": "Adafruit Learning System",
+  "author": "Adafruit",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://learn.adafruit.com/",
+  "why": "Инструкции по сотням модулей. Удобно искать схему подключения и типичные ошибки.",
+  "modules": [
+   "elec",
+   "bus"
+  ]
+ },
+ {
+  "title": "Ben Eater",
+  "author": "Ben Eater",
+  "kind": "video",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://eater.net/",
+  "why": "Компьютер на макетной плате, UART и USB руками. После этого шины и регистры перестают быть магией.",
+  "modules": [
+   "elec",
+   "mcu",
+   "bus"
+  ]
+ },
+ {
+  "title": "Phil's Lab",
+  "author": "Philip Salmony",
+  "kind": "video",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.youtube.com/@PhilsLab",
+  "why": "Разводка плат со STM32, фильтры, управление. Видно работу инженера от схемы до прошивки.",
+  "modules": [
+   "elec",
+   "ctrl"
+  ]
+ },
+ {
+  "title": "DigiKey",
+  "author": "DigiKey",
+  "kind": "video",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.youtube.com/@DigiKey",
+  "why": "Серии о RTOS, Zephyr, KiCad и Embedded Linux с примерами на недорогих платах.",
+  "modules": [
+   "rtos",
+   "elec",
+   "linux"
+  ]
+ },
+ {
+  "title": "EEVblog",
+  "author": "Dave Jones",
+  "kind": "video",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.youtube.com/@EEVblog",
+  "why": "Приборы, разборы устройств и основы измерений.",
+  "modules": [
+   "elec"
+  ]
+ },
+ {
+  "title": "KiCad Documentation",
+  "author": "KiCad",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://docs.kicad.org/",
+  "why": "Официальное введение: первая схема и плата за вечер.",
+  "modules": [
+   "elec"
+  ]
+ },
+ {
+  "title": "PulseView",
+  "author": "sigrok",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://sigrok.org/wiki/PulseView",
+  "why": "Открытая программа для логических анализаторов с расшифровкой UART, I²C, SPI и CAN.",
+  "modules": [
+   "elec",
+   "bus"
+  ]
+ },
+ {
+  "title": "OpenOCD User's Guide",
+  "author": "OpenOCD",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://openocd.org/doc/html/index.html",
+  "why": "Настройка связи между GDB и платой.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "Debugging with GDB",
+  "author": "GNU",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/",
+  "why": "Полный справочник отладчика. Начните с точек останова и наблюдения.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "SEGGER RTT",
+  "author": "SEGGER",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.segger.com/products/debug-probes/j-link/technology/about-real-time-transfer/",
+  "why": "Как устроен быстрый вывод логов через память.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "Unity",
+  "author": "ThrowTheSwitch",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://github.com/ThrowTheSwitch/Unity",
+  "why": "Небольшая библиотека юнит-тестов на C. Работает и на компьютере, и на плате.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "Test-Driven Development for Embedded C",
+  "author": "James W. Grenning",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": false,
+  "url": "https://pragprog.com/titles/jgade/test-driven-development-for-embedded-c/",
+  "why": "Как тестировать прошивку без платы. Вам будет близко по опыту с PHPUnit.",
+  "modules": [
+   "debug",
+   "c"
+  ]
+ },
+ {
+  "title": "Cppcheck",
+  "author": "Cppcheck",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://cppcheck.sourceforge.io/",
+  "why": "Статический анализ C и C++. Первый кандидат в CI прошивки.",
+  "modules": [
+   "debug"
+  ]
+ },
+ {
+  "title": "cppreference: C",
+  "author": "cppreference",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://en.cppreference.com/w/c",
+  "why": "Точный справочник по языку и библиотеке.",
+  "modules": [
+   "c",
+   "cpp"
+  ]
+ },
+ {
+  "title": "Modern C, 3-е издание",
+  "author": "Jens Gustedt",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://gustedt.gitlabpages.inria.fr/modern-c/",
+  "why": "Современный C вплоть до C23. На странице автора есть свободная электронная версия.",
+  "modules": [
+   "c"
+  ]
+ },
+ {
+  "title": "Learn C++",
+  "author": "learncpp.com",
+  "kind": "course",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.learncpp.com/",
+  "why": "Последовательный курс C++ с упражнениями. Брать после модуля C.",
+  "modules": [
+   "cpp"
+  ]
+ },
+ {
+  "title": "C++ Core Guidelines",
+  "author": "B. Stroustrup, H. Sutter",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+  "why": "Правила современного C++ с объяснением причин.",
+  "modules": [
+   "cpp"
+  ]
+ },
+ {
+  "title": "Embedded Template Library",
+  "author": "John Wellbelove",
+  "kind": "tool",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.etlcpp.com/",
+  "why": "Контейнеры в духе STL с фиксированной ёмкостью, без кучи.",
+  "modules": [
+   "cpp"
+  ]
+ },
+ {
+  "title": "MISRA C",
+  "author": "MISRA",
+  "kind": "standard",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": false,
+  "url": "https://misra.org.uk/misra-c/",
+  "why": "Официальная страница правил. Для начала достаточно понимать их цель, покупать не обязательно.",
+  "modules": [
+   "c",
+   "debug"
+  ]
+ },
+ {
+  "title": "SEI CERT C Coding Standard",
+  "author": "SEI, Carnegie Mellon",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/",
+  "why": "Правила безопасного C с примерами плохого и хорошего кода.",
+  "modules": [
+   "c"
+  ]
+ },
+ {
+  "title": "UM10204: I²C-bus specification",
+  "author": "NXP",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+  "why": "Первоисточник по I²C: уровни, времена, расчёт подтяжек, освобождение шины.",
+  "modules": [
+   "bus"
+  ]
+ },
+ {
+  "title": "Modbus Specifications",
+  "author": "Modbus Organization",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.modbus.org/modbus-specifications",
+  "why": "Протокол и работа по последовательной линии. Короткие документы, читаются за вечер.",
+  "modules": [
+   "bus"
+  ]
+ },
+ {
+  "title": "CAN Knowledge",
+  "author": "CAN in Automation",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.can-cia.org/can-knowledge",
+  "why": "Описание CAN, CAN FD и протоколов верхнего уровня от отраслевого объединения.",
+  "modules": [
+   "bus"
+  ]
+ },
+ {
+  "title": "CAN Bus Explained",
+  "author": "CSS Electronics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial",
+  "why": "Самое доступное введение в CAN с картинками.",
+  "modules": [
+   "bus"
+  ]
+ },
+ {
+  "title": "USB in a NutShell",
+  "author": "Beyond Logic",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.beyondlogic.org/usbnutshell/usb1.shtml",
+  "why": "USB глазами разработчика устройства: дескрипторы, типы передач.",
+  "modules": [
+   "bus"
+  ]
+ },
+ {
+  "title": "The RS-485 Design Guide (SLLA272)",
+  "author": "Texas Instruments",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.ti.com/lit/an/slla272d/slla272d.pdf",
+  "why": "Терминаторы, подтяжка линии, длина и заземление.",
+  "modules": [
+   "bus",
+   "elec"
+  ]
+ },
+ {
+  "title": "BME280 Datasheet",
+  "author": "Bosch Sensortec",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf",
+  "why": "Хороший учебный datasheet: регистры, калибровка, формулы. По нему сделан проект метеостанции.",
+  "modules": [
+   "bus",
+   "ctrl"
+  ]
+ },
+ {
+  "title": "MQTT 5.0",
+  "author": "OASIS",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html",
+  "why": "Первоисточник по QoS, retain и завещанию.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "Eclipse Mosquitto",
+  "author": "Eclipse",
+  "kind": "tool",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://mosquitto.org/",
+  "why": "Лёгкий брокер MQTT и утилиты для проверки из терминала.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "MCUboot",
+  "author": "MCUboot",
+  "kind": "tool",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://docs.mcuboot.com/",
+  "why": "Открытый загрузчик с подписью и откатом. Сравните с тем, что напишете сами.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "ETSI EN 303 645",
+  "author": "ETSI",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.etsi.org/deliver/etsi_en/303600_303699/303645/03.01.03_60/en_303645v030103p.pdf",
+  "why": "Базовые требования безопасности потребительского IoT. Удобен как чек-лист.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "The Hardware Hacking Handbook",
+  "author": "J. van Woudenberg, C. O'Flynn",
+  "kind": "book",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": false,
+  "url": "https://nostarch.com/hardwarehacking",
+  "why": "Как ломают устройства. Помогает понять, от чего вообще защищаться.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "LoRaWAN",
+  "author": "The Things Network",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.thethingsnetwork.org/docs/lorawan/",
+  "why": "Понятная документация о сети LoRaWAN, классах устройств и ограничениях эфира.",
+  "modules": [
+   "iot"
+  ]
+ },
+ {
+  "title": "Материалы курсов Bootlin",
+  "author": "Bootlin",
+  "kind": "course",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://bootlin.com/docs/",
+  "why": "Слайды и лабораторные по Embedded Linux, ядру, Buildroot и Yocto. Главный источник модуля Linux.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "Mastering Embedded Linux Development, 4-е издание",
+  "author": "F. Vasquez, C. Simmonds",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": false,
+  "url": "https://www.packtpub.com/en-us/product/mastering-embedded-linux-development-9781803232591",
+  "why": "Весь путь встраиваемого Linux в одной книге: загрузчик, ядро, Buildroot, Yocto, отладка.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "The Buildroot user manual",
+  "author": "Buildroot",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://buildroot.org/downloads/manual/manual.html",
+  "why": "Руководство на одной странице. Нужны главы о своём проекте и BR2_EXTERNAL.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "Yocto Project Documentation",
+  "author": "Yocto Project",
+  "kind": "doc",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://docs.yoctoproject.org/",
+  "why": "Официальные руководства. Начните с Quick Build и обзора понятий.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "The Linux Kernel Module Programming Guide",
+  "author": "P. J. Salzman и другие",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://sysprog21.github.io/lkmpg/",
+  "why": "Модули ядра с примерами для современных версий.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "Linux Device Drivers, 3-е издание",
+  "author": "J. Corbet, A. Rubini, G. Kroah-Hartman",
+  "kind": "book",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://lwn.net/Kernel/LDD3/",
+  "why": "Классика о драйверах. API устарел, но идеи о блокировках и памяти верны.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "The Linux Kernel documentation",
+  "author": "kernel.org",
+  "kind": "doc",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://docs.kernel.org/",
+  "why": "Первоисточник: I²C, IIO, devicetree, V4L2.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "Devicetree Specification",
+  "author": "devicetree.org",
+  "kind": "standard",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://www.devicetree.org/specifications/",
+  "why": "Формальное описание синтаксиса и стандартных свойств.",
+  "modules": [
+   "linux",
+   "rtos"
+  ]
+ },
+ {
+  "title": "GStreamer Documentation",
+  "author": "GStreamer",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://gstreamer.freedesktop.org/documentation/",
+  "why": "Учебник и справочник элементов.",
+  "modules": [
+   "linux"
+  ]
+ },
+ {
+  "title": "Kalman and Bayesian Filters in Python",
+  "author": "Roger Labbe",
+  "kind": "book",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python",
+  "why": "Фильтр Калмана через код и графики, а не через доказательства.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "Kalman Filter Explained Through Examples",
+  "author": "Alex Becker",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://kalmanfilter.net/",
+  "why": "Введение на числовых примерах, шаг за шагом.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "PID Without a PhD",
+  "author": "Tim Wescott",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://www.wescottdesign.com/articles/pid/pidWithoutAPhd.pdf",
+  "why": "Короткая статья о настройке PID без тяжёлой математики.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "Feedback Systems",
+  "author": "K. Åström, R. Murray",
+  "kind": "book",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://fbswiki.org/wiki/index.php/Main_Page",
+  "why": "Учебник по теории управления, свободно доступен на сайте авторов.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "MAVLink Developer Guide",
+  "author": "MAVLink",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://mavlink.io/en/",
+  "why": "Формат сообщений и генерация библиотек.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "PX4 User Guide",
+  "author": "PX4",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://docs.px4.io/main/en/",
+  "why": "Устройство открытого автопилота и запуск в симуляторе.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "ArduPilot Dev",
+  "author": "ArduPilot",
+  "kind": "doc",
+  "lang": "en",
+  "level": "продвинутый",
+  "free": true,
+  "url": "https://ardupilot.org/dev/",
+  "why": "Архитектура, сборка и симуляция ArduPilot.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "ROS 2 Documentation (Jazzy)",
+  "author": "Open Robotics",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://docs.ros.org/en/jazzy/",
+  "why": "Уроки по узлам, темам и сервисам.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "LiteRT for Microcontrollers",
+  "author": "Google",
+  "kind": "doc",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://developers.google.com/edge/litert/microcontrollers/overview",
+  "why": "Запуск нейросетей на микроконтроллере, бывший TensorFlow Lite Micro.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "Edge Impulse Documentation",
+  "author": "Edge Impulse",
+  "kind": "doc",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://docs.edgeimpulse.com/",
+  "why": "Сбор данных с датчика и обучение маленькой модели через веб-интерфейс.",
+  "modules": [
+   "ctrl"
+  ]
+ },
+ {
+  "title": "Electrical Engineering Stack Exchange",
+  "author": "Stack Exchange",
+  "kind": "community",
+  "lang": "en",
+  "level": "начальный",
+  "free": true,
+  "url": "https://electronics.stackexchange.com/",
+  "why": "Вопросы по схемам. Приложите схему и измерения — ответят быстрее и точнее.",
+  "modules": [
+   "elec",
+   "bus"
+  ]
+ },
+ {
+  "title": "ST Community",
+  "author": "STMicroelectronics",
+  "kind": "community",
+  "lang": "en",
+  "level": "средний",
+  "free": true,
+  "url": "https://community.st.com/",
+  "why": "Форум по STM32, отвечают и сотрудники ST.",
+  "modules": [
+   "mcu"
+  ]
+ },
+ {
+  "title": "STM32 з нуля без HAL, часть 1",
+  "author": "DOU",
+  "kind": "community",
+  "lang": "uk",
+  "level": "средний",
+  "free": true,
+  "url": "https://dou.ua/goto/pH56",
+  "why": "Начало украинской серии: регистры, прерывания, дальше FreeRTOS и Embedded Linux.",
+  "modules": [
+   "mcu",
+   "rtos",
+   "linux"
+  ]
+ },
+ {
+  "title": "Собеседование Embedded: 200+ вопросов",
+  "author": "DOU",
+  "kind": "community",
+  "lang": "uk",
+  "level": "средний",
+  "free": true,
+  "url": "https://dou.ua/lenta/articles/interview-embedded-engineer/",
+  "why": "Вопросы украинских компаний по уровням. Полезно для самопроверки после модулей.",
+  "modules": [
+   "c",
+   "mcu",
+   "rtos"
+  ]
+ },
+ {
+  "title": "Программирование микроконтроллеров",
+  "author": "Хабр",
+  "kind": "community",
+  "lang": "ru",
+  "level": "средний",
+  "free": true,
+  "url": "https://habr.com/ru/hubs/controllers/articles/",
+  "why": "Статьи и разборы на русском. Качество разное, проверяйте по документации.",
+  "modules": [
+   "mcu",
+   "bus"
+  ]
+ }
+]

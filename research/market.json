@@ -1,0 +1,4807 @@
+{
+ "source": "https://jobs.dou.ua/vacancies/?category=Embedded",
+ "collected": "2026-12-22",
+ "total": 165,
+ "listed": 165,
+ "stopped": "",
+ "groups": [
+  {
+   "group": "Языки",
+   "skills": [
+    {
+     "id": "cpp",
+     "name": "C++",
+     "count": 97,
+     "share": 59,
+     "junior": 0
+    },
+    {
+     "id": "c",
+     "name": "C",
+     "count": 95,
+     "share": 58,
+     "junior": 0
+    },
+    {
+     "id": "python",
+     "name": "Python",
+     "count": 95,
+     "share": 58,
+     "junior": 1
+    },
+    {
+     "id": "bash",
+     "name": "Bash / shell",
+     "count": 26,
+     "share": 16,
+     "junior": 0
+    },
+    {
+     "id": "matlab",
+     "name": "MATLAB / Simulink",
+     "count": 17,
+     "share": 10,
+     "junior": 0
+    },
+    {
+     "id": "hdl",
+     "name": "Verilog / VHDL (FPGA)",
+     "count": 13,
+     "share": 8,
+     "junior": 0
+    },
+    {
+     "id": "asm",
+     "name": "Assembler",
+     "count": 10,
+     "share": 6,
+     "junior": 0
+    },
+    {
+     "id": "rust",
+     "name": "Rust",
+     "count": 7,
+     "share": 4,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Микроконтроллеры и процессоры",
+   "skills": [
+    {
+     "id": "stm32",
+     "name": "STM32",
+     "count": 61,
+     "share": 37,
+     "junior": 1
+    },
+    {
+     "id": "sbc",
+     "name": "Raspberry Pi / одноплатники",
+     "count": 41,
+     "share": 25,
+     "junior": 0
+    },
+    {
+     "id": "cortexm",
+     "name": "ARM Cortex-M",
+     "count": 32,
+     "share": 19,
+     "junior": 0
+    },
+    {
+     "id": "jetson",
+     "name": "NVIDIA Jetson",
+     "count": 25,
+     "share": 15,
+     "junior": 0
+    },
+    {
+     "id": "esp32",
+     "name": "ESP32 / ESP8266",
+     "count": 23,
+     "share": 14,
+     "junior": 0
+    },
+    {
+     "id": "avr",
+     "name": "AVR / Arduino",
+     "count": 15,
+     "share": 9,
+     "junior": 0
+    },
+    {
+     "id": "soc",
+     "name": "SoC / SoM (Qualcomm, Zynq…)",
+     "count": 8,
+     "share": 5,
+     "junior": 0
+    },
+    {
+     "id": "pic",
+     "name": "PIC / Microchip",
+     "count": 7,
+     "share": 4,
+     "junior": 0
+    },
+    {
+     "id": "riscv",
+     "name": "RISC-V",
+     "count": 6,
+     "share": 4,
+     "junior": 0
+    },
+    {
+     "id": "nxp",
+     "name": "NXP / i.MX / S32",
+     "count": 4,
+     "share": 2,
+     "junior": 0
+    },
+    {
+     "id": "nrf",
+     "name": "Nordic nRF",
+     "count": 3,
+     "share": 2,
+     "junior": 0
+    },
+    {
+     "id": "ti",
+     "name": "TI (MSP430, C2000, Tiva)",
+     "count": 0,
+     "share": 0,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Интерфейсы и периферия",
+   "skills": [
+    {
+     "id": "uart",
+     "name": "UART / RS-485",
+     "count": 80,
+     "share": 48,
+     "junior": 1
+    },
+    {
+     "id": "i2c",
+     "name": "I²C",
+     "count": 76,
+     "share": 46,
+     "junior": 1
+    },
+    {
+     "id": "spi",
+     "name": "SPI",
+     "count": 75,
+     "share": 45,
+     "junior": 1
+    },
+    {
+     "id": "can",
+     "name": "CAN",
+     "count": 55,
+     "share": 33,
+     "junior": 0
+    },
+    {
+     "id": "ethernet",
+     "name": "Ethernet",
+     "count": 29,
+     "share": 18,
+     "junior": 0
+    },
+    {
+     "id": "usb",
+     "name": "USB",
+     "count": 22,
+     "share": 13,
+     "junior": 0
+    },
+    {
+     "id": "timers",
+     "name": "Таймеры / PWM",
+     "count": 22,
+     "share": 13,
+     "junior": 0
+    },
+    {
+     "id": "irq",
+     "name": "Прерывания",
+     "count": 21,
+     "share": 13,
+     "junior": 0
+    },
+    {
+     "id": "dma",
+     "name": "DMA",
+     "count": 19,
+     "share": 12,
+     "junior": 0
+    },
+    {
+     "id": "adc",
+     "name": "ADC / DAC",
+     "count": 16,
+     "share": 10,
+     "junior": 0
+    },
+    {
+     "id": "mipi",
+     "name": "MIPI CSI / DSI",
+     "count": 11,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "modbus",
+     "name": "Modbus",
+     "count": 4,
+     "share": 2,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Связь и сети",
+   "skills": [
+    {
+     "id": "rf",
+     "name": "Радио (RF, SDR)",
+     "count": 45,
+     "share": 27,
+     "junior": 1
+    },
+    {
+     "id": "mavlink",
+     "name": "MAVLink",
+     "count": 33,
+     "share": 20,
+     "junior": 0
+    },
+    {
+     "id": "tcpip",
+     "name": "TCP/IP, UDP, сокеты",
+     "count": 23,
+     "share": 14,
+     "junior": 0
+    },
+    {
+     "id": "gnss",
+     "name": "GPS / GNSS",
+     "count": 23,
+     "share": 14,
+     "junior": 0
+    },
+    {
+     "id": "mqtt",
+     "name": "MQTT / HTTP / IoT-облако",
+     "count": 17,
+     "share": 10,
+     "junior": 0
+    },
+    {
+     "id": "lora",
+     "name": "LoRa / LoRaWAN / ELRS",
+     "count": 16,
+     "share": 10,
+     "junior": 0
+    },
+    {
+     "id": "ble",
+     "name": "Bluetooth / BLE",
+     "count": 12,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "wifi",
+     "name": "Wi-Fi",
+     "count": 11,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "cellular",
+     "name": "GSM / LTE / NB-IoT",
+     "count": 8,
+     "share": 5,
+     "junior": 0
+    },
+    {
+     "id": "zigbee",
+     "name": "Zigbee / Thread / Matter",
+     "count": 5,
+     "share": 3,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Операционные системы",
+   "skills": [
+    {
+     "id": "linux",
+     "name": "Linux",
+     "count": 82,
+     "share": 50,
+     "junior": 1
+    },
+    {
+     "id": "rtos",
+     "name": "RTOS (любая)",
+     "count": 42,
+     "share": 25,
+     "junior": 0
+    },
+    {
+     "id": "emblinux",
+     "name": "Embedded Linux: Yocto / Buildroot",
+     "count": 42,
+     "share": 25,
+     "junior": 0
+    },
+    {
+     "id": "drivers",
+     "name": "Разработка драйверов",
+     "count": 38,
+     "share": 23,
+     "junior": 0
+    },
+    {
+     "id": "kernel",
+     "name": "Ядро и драйверы Linux",
+     "count": 18,
+     "share": 11,
+     "junior": 0
+    },
+    {
+     "id": "freertos",
+     "name": "FreeRTOS",
+     "count": 16,
+     "share": 10,
+     "junior": 0
+    },
+    {
+     "id": "baremetal",
+     "name": "Bare-metal",
+     "count": 15,
+     "share": 9,
+     "junior": 0
+    },
+    {
+     "id": "uboot",
+     "name": "Загрузчики (bootloader, U-Boot)",
+     "count": 15,
+     "share": 9,
+     "junior": 0
+    },
+    {
+     "id": "ros",
+     "name": "ROS / ROS 2",
+     "count": 13,
+     "share": 8,
+     "junior": 0
+    },
+    {
+     "id": "zephyr",
+     "name": "Zephyr",
+     "count": 10,
+     "share": 6,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Железо и измерения",
+   "skills": [
+    {
+     "id": "sensors",
+     "name": "Датчики, IMU",
+     "count": 65,
+     "share": 39,
+     "junior": 0
+    },
+    {
+     "id": "datasheet",
+     "name": "Datasheet и техдокументация",
+     "count": 64,
+     "share": 39,
+     "junior": 1
+    },
+    {
+     "id": "schematics",
+     "name": "Чтение схем, схемотехника",
+     "count": 61,
+     "share": 37,
+     "junior": 1
+    },
+    {
+     "id": "scope",
+     "name": "Осциллограф / логический анализатор",
+     "count": 54,
+     "share": 33,
+     "junior": 1
+    },
+    {
+     "id": "solder",
+     "name": "Пайка",
+     "count": 26,
+     "share": 16,
+     "junior": 0
+    },
+    {
+     "id": "pcb",
+     "name": "Разводка плат (Altium, KiCad)",
+     "count": 20,
+     "share": 12,
+     "junior": 0
+    },
+    {
+     "id": "power",
+     "name": "Питание, батареи, DC-DC",
+     "count": 18,
+     "share": 11,
+     "junior": 0
+    },
+    {
+     "id": "motors",
+     "name": "Моторы, ESC, FOC",
+     "count": 13,
+     "share": 8,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Алгоритмы и предметка",
+   "skills": [
+    {
+     "id": "cv",
+     "name": "Видео и компьютерное зрение",
+     "count": 46,
+     "share": 28,
+     "junior": 0
+    },
+    {
+     "id": "ardupilot",
+     "name": "ArduPilot / PX4 / Betaflight",
+     "count": 44,
+     "share": 27,
+     "junior": 0
+    },
+    {
+     "id": "control",
+     "name": "Управление: PID, автоматика",
+     "count": 31,
+     "share": 19,
+     "junior": 0
+    },
+    {
+     "id": "dsp",
+     "name": "ЦОС, фильтры, Калман",
+     "count": 31,
+     "share": 19,
+     "junior": 0
+    },
+    {
+     "id": "crypto",
+     "name": "Криптография и безопасность",
+     "count": 12,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "ml",
+     "name": "ML / нейросети на устройстве",
+     "count": 8,
+     "share": 5,
+     "junior": 0
+    },
+    {
+     "id": "safety",
+     "name": "MISRA, ISO 26262, стандарты",
+     "count": 5,
+     "share": 3,
+     "junior": 0
+    }
+   ]
+  },
+  {
+   "group": "Процесс и инструменты",
+   "skills": [
+    {
+     "id": "git",
+     "name": "Git",
+     "count": 48,
+     "share": 29,
+     "junior": 0
+    },
+    {
+     "id": "gdb",
+     "name": "Отладка: GDB, JTAG/SWD, J-Link",
+     "count": 26,
+     "share": 16,
+     "junior": 0
+    },
+    {
+     "id": "tests",
+     "name": "Тесты: unit, HIL",
+     "count": 19,
+     "share": 12,
+     "junior": 0
+    },
+    {
+     "id": "ide",
+     "name": "STM32Cube / HAL / Keil / IAR",
+     "count": 16,
+     "share": 10,
+     "junior": 0
+    },
+    {
+     "id": "cmake",
+     "name": "CMake / Make",
+     "count": 15,
+     "share": 9,
+     "junior": 0
+    },
+    {
+     "id": "cicd",
+     "name": "CI/CD",
+     "count": 14,
+     "share": 8,
+     "junior": 0
+    },
+    {
+     "id": "review",
+     "name": "Code review",
+     "count": 12,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "ota",
+     "name": "OTA-обновления",
+     "count": 11,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "oop",
+     "name": "Алгоритмы, структуры данных, ООП",
+     "count": 11,
+     "share": 7,
+     "junior": 0
+    },
+    {
+     "id": "docker",
+     "name": "Docker",
+     "count": 9,
+     "share": 5,
+     "junior": 0
+    },
+    {
+     "id": "gcc",
+     "name": "GCC / Clang toolchain",
+     "count": 7,
+     "share": 4,
+     "junior": 0
+    },
+    {
+     "id": "ai",
+     "name": "AI-инструменты в работе",
+     "count": 4,
+     "share": 2,
+     "junior": 0
+    }
+   ]
+  }
+ ],
+ "levels": [
+  [
+   "Не указан в названии",
+   123
+  ],
+  [
+   "Senior",
+   25
+  ],
+  [
+   "Lead / Principal / Architect",
+   10
+  ],
+  [
+   "Middle",
+   6
+  ],
+  [
+   "Junior / Trainee",
+   1
+  ]
+ ],
+ "english": [
+  [
+   "не указан",
+   128
+  ],
+  [
+   "B1",
+   17
+  ],
+  [
+   "A2",
+   10
+  ],
+  [
+   "B2",
+   6
+  ],
+  [
+   "C1+",
+   4
+  ]
+ ],
+ "years": [
+  [
+   "1",
+   15
+  ],
+  [
+   "2",
+   22
+  ],
+  [
+   "3",
+   19
+  ],
+  [
+   "4",
+   11
+  ],
+  [
+   "5",
+   10
+  ],
+  [
+   "7",
+   1
+  ],
+  [
+   "8",
+   1
+  ],
+  [
+   "10",
+   1
+  ],
+  [
+   "не указан",
+   85
+  ]
+ ],
+ "domains": [
+  [
+   "Дроны, БпЛА, оборона",
+   126
+  ],
+  [
+   "Робототехника",
+   40
+  ],
+  [
+   "Промышленность, автоматика",
+   16
+  ],
+  [
+   "IoT, умный дом",
+   13
+  ],
+  [
+   "Телеком и сети",
+   13
+  ],
+  [
+   "Автомобили",
+   11
+  ],
+  [
+   "Медицина",
+   4
+  ],
+  [
+   "Энергетика",
+   3
+  ],
+  [
+   "Потребительская электроника",
+   2
+  ]
+ ],
+ "remote": 24,
+ "reservation": 94,
+ "cities": [
+  [
+   "Київ",
+   115
+  ],
+  [
+   "Львів",
+   34
+  ],
+  [
+   "віддалено",
+   24
+  ],
+  [
+   "Івано-Франківськ",
+   6
+  ],
+  [
+   "за кордоном",
+   6
+  ],
+  [
+   "Дніпро",
+   5
+  ],
+  [
+   "Одеса",
+   4
+  ],
+  [
+   "Харків",
+   4
+  ],
+  [
+   "Вишневе (Київська обл.)",
+   2
+  ],
+  [
+   "Дніпропетровська область",
+   1
+  ],
+  [
+   "Вінниця",
+   1
+  ],
+  [
+   "Тернопіль",
+   1
+  ]
+ ],
+ "salaries": [
+  {
+   "title": "Інженер-електронщик",
+   "company": "1-й Окремий Центр БпС",
+   "salary": "від $1200",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "company": "427-а окрема бригада безпілотних систем Рарог",
+   "salary": "$1200–1650",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Програміст-електронщик",
+   "company": "81 окрема аеромобільна Слобожанська бригада",
+   "salary": "$500–1250",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded-розробник",
+   "company": "81 окрема аеромобільна Слобожанська бригада",
+   "salary": "$500–1250",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Інженер з інтеграції систем зв’язку та відеопередачі (Embedded / Linux / UAV)",
+   "company": "NDA Recruitment",
+   "salary": "$1500–3000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded / Ardupilot Engineer (R&D)",
+   "company": "Vyriy Industries",
+   "salary": "$1800–4400",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Інженер",
+   "company": "ФСК",
+   "salary": "$1000–2000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "UAV Systems Engineer (RF & Video Links)",
+   "company": "NDA Recruitment",
+   "salary": "$2000–3500",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Firmware Engineer",
+   "company": "Edgerun",
+   "salary": "$5000–7000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Systems Engineer (R&D)",
+   "company": "Deftak",
+   "salary": "$3000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded engineer / Розробник вбудованих систем для НРК",
+   "company": "427-а окрема бригада безпілотних систем Рарог",
+   "salary": "$1100–2800",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Linux Engineer (R&D)",
+   "company": "Vyriy Industries",
+   "salary": "$1800–3500",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Middle Embedded Engineer",
+   "company": "Лють FPV",
+   "salary": "$1300–2200",
+   "level": "Middle"
+  },
+  {
+   "title": "Програміст НРК",
+   "company": "429 окрема бригада безпілотних систем «АХІЛЛЕС»",
+   "salary": "$1200–3000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Engineer (ATE)",
+   "company": "KRAY",
+   "salary": "$1000–1500",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded-розробник",
+   "company": "81 окрема аеромобільна Слобожанська бригада",
+   "salary": "$500–1250",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Middle Embedded UAV C++ Developer",
+   "company": "AirUnit",
+   "salary": "$3300–5500",
+   "level": "Middle"
+  },
+  {
+   "title": "Senior Ardupilot/ Arduplane Engineer",
+   "company": "UFORCE",
+   "salary": "$3500–5000",
+   "level": "Senior"
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "KRAY",
+   "salary": "$1000–1500",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "Mobile Soft",
+   "salary": "від $1300",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Technical Support Engineer (UAV / БпЛА)",
+   "company": "AUDM",
+   "salary": "$1350–1550",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Systems & Electronics Engineer",
+   "company": "AI Armaments",
+   "salary": "від $2000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Інженер з робототехніĸи (UAV/UAS)",
+   "company": "Frontline Robotics",
+   "salary": "$4000–6000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Інженер-програміст мікроконтролерів та мікрокомп’ютерів (ArduPilot, схемотехніка)",
+   "company": "429 окрема бригада безпілотних систем «АХІЛЛЕС»",
+   "salary": "$500–2800",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "company": "429 окрема бригада безпілотних систем «АХІЛЛЕС»",
+   "salary": "$1200–2800",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Software Engineer (Embedded C/C++)",
+   "company": "Bavovna Defence",
+   "salary": "$1500–4000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Senior Firmware Engineer",
+   "company": "WowCube",
+   "salary": "$5500–6500",
+   "level": "Senior"
+  },
+  {
+   "title": "Senior GNC Engineer / UAV Integration Lead",
+   "company": "Vernius Systems",
+   "salary": "$6000–9000",
+   "level": "Lead / Principal / Architect"
+  },
+  {
+   "title": "UAV Systems Integration Engineer (Embedded / Robotics)UAV engineer",
+   "company": "БФ Україна назавжди",
+   "salary": "$3000–4800",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Embedded Software Engineer (C/C++, STM32)",
+   "company": "NDA R&D",
+   "salary": "$2000–3000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Сontrol Systems Engineer",
+   "company": "NDA Recruitment",
+   "salary": "$3000–7000",
+   "level": "Не указан в названии"
+  },
+  {
+   "title": "Senior FPGA Design Engineer",
+   "company": "Infineon Technologies",
+   "salary": "$2000–5000",
+   "level": "Senior"
+  }
+ ],
+ "vacancies": [
+  {
+   "title": "Principal Embedded Software Engineer",
+   "company": "Intellias",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/intellias/vacancies/380860/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "asm",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "rtos",
+    "baremetal",
+    "uboot",
+    "drivers",
+    "schematics",
+    "scope",
+    "datasheet",
+    "crypto",
+    "safety",
+    "gdb",
+    "cicd",
+    "tests",
+    "review",
+    "ota"
+   ]
+  },
+  {
+   "title": "QA Embedded Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/375736/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "rf",
+    "tcpip",
+    "mavlink",
+    "linux",
+    "schematics",
+    "ardupilot",
+    "tests"
+   ]
+  },
+  {
+   "title": "Інженер-електронщик",
+   "company": "1-й Окремий Центр БпС",
+   "cities": "Дніпропетровська область",
+   "url": "https://jobs.dou.ua/companies/14-okremii-polk-bpak/vacancies/370641/",
+   "level": "Не указан в названии",
+   "salary": "від $1200",
+   "skills": [
+    "asm",
+    "schematics",
+    "pcb"
+   ]
+  },
+  {
+   "title": "Embedded / Flight Software Engineer (Ada/SPARK інженер)",
+   "company": "Lavriv, Sole Proprietor (Ukraine)",
+   "cities": "Івано-Франківськ",
+   "url": "https://jobs.dou.ua/companies/fop-lavriv/vacancies/372828/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "timers",
+    "dma",
+    "irq",
+    "gnss",
+    "drivers",
+    "sensors",
+    "control",
+    "dsp",
+    "safety",
+    "gcc"
+   ]
+  },
+  {
+   "title": "Інженер-розробник, Embedded-програміст (електроніка, мікроконтролери)",
+   "company": "Lavriv, Sole Proprietor (Ukraine)",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/fop-lavriv/vacancies/372932/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "avr",
+    "pic",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "adc",
+    "timers",
+    "ethernet",
+    "lora",
+    "cellular",
+    "gnss",
+    "freertos",
+    "rtos",
+    "uboot",
+    "drivers",
+    "pcb",
+    "scope",
+    "git",
+    "ide",
+    "ota"
+   ]
+  },
+  {
+   "title": "Senior Embedded Engineer",
+   "company": "NEROS",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/neros/vacancies/353792/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "nrf",
+    "pic",
+    "nxp",
+    "lora",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Systems/Embedded Linux Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/383479/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "tcpip",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "crypto",
+    "gdb",
+    "cicd",
+    "tests",
+    "ota",
+    "oop"
+   ]
+  },
+  {
+   "title": "Senior Autonomy Systems Integration Engineer",
+   "company": "CodeIT",
+   "cities": "за кордоном, віддалено",
+   "url": "https://jobs.dou.ua/companies/codeit/vacancies/383462/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "can",
+    "gnss",
+    "ros",
+    "sensors",
+    "control"
+   ]
+  },
+  {
+   "title": "C++ Developer (Embedded)",
+   "company": "Ajax Systems",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/383459/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "bash",
+    "tcpip",
+    "linux",
+    "cv",
+    "git",
+    "cmake",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Інженер з розробки та тестування батарей",
+   "company": "Miltech NDA",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/miltech-nda/vacancies/338933/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "datasheet",
+    "power",
+    "sensors"
+   ]
+  },
+  {
+   "title": "Embedded Developer (R&D)",
+   "company": "TENCORE",
+   "cities": "Вишневе (Київська обл.)",
+   "url": "https://jobs.dou.ua/companies/tencore/vacancies/383440/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rf",
+    "tcpip",
+    "linux",
+    "emblinux",
+    "kernel",
+    "drivers",
+    "datasheet",
+    "sensors",
+    "cv",
+    "git",
+    "cmake",
+    "cicd",
+    "docker"
+   ]
+  },
+  {
+   "title": "Embedded/Hardware Engineer (Automation NPI)",
+   "company": "Ajax Systems",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/383408/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "sbc",
+    "tcpip",
+    "drivers",
+    "pcb",
+    "scope",
+    "solder",
+    "datasheet",
+    "dsp",
+    "cv",
+    "git",
+    "oop"
+   ]
+  },
+  {
+   "title": "Embedded Developer (Software Team)",
+   "company": "TENCORE",
+   "cities": "Вишневе (Київська обл.)",
+   "url": "https://jobs.dou.ua/companies/tencore/vacancies/364882/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rf",
+    "tcpip",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "kernel",
+    "drivers",
+    "datasheet",
+    "sensors",
+    "cv",
+    "git",
+    "cmake",
+    "cicd",
+    "docker"
+   ]
+  },
+  {
+   "title": "Embedded Developer",
+   "company": "Miltech NDA",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/miltech-nda/vacancies/347443/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "ethernet",
+    "mavlink",
+    "drivers",
+    "sensors",
+    "motors",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "company": "427-а окрема бригада безпілотних систем Рарог",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/427-i-okremii-polk-bezpilotnih-sistem-rarog/vacancies/338044/",
+   "level": "Не указан в названии",
+   "salary": "$1200–1650",
+   "skills": [
+    "c",
+    "python",
+    "rust",
+    "avr",
+    "lora",
+    "cellular",
+    "linux",
+    "schematics"
+   ]
+  },
+  {
+   "title": "Embedded Linux Engineer",
+   "company": "Stellar Jet",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/stellar-jet/vacancies/368176/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "bash",
+    "sbc",
+    "jetson",
+    "linux",
+    "emblinux",
+    "drivers",
+    "cv",
+    "git",
+    "cmake",
+    "cicd"
+   ]
+  },
+  {
+   "title": "Hardware Engineer (PCB)",
+   "company": "Everstar",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/359165/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "asm",
+    "stm32",
+    "esp32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "mipi",
+    "drivers",
+    "schematics",
+    "pcb",
+    "power",
+    "sensors",
+    "motors",
+    "cv"
+   ]
+  },
+  {
+   "title": "Senior UAV Systems Engineer (#5925)",
+   "company": "N-iX",
+   "cities": "Київ, Львів, Дніпро, Вінниця, Івано-Франківськ, Тернопіль, віддалено",
+   "url": "https://jobs.dou.ua/companies/n-ix/vacancies/377088/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "ethernet",
+    "mqtt",
+    "gnss",
+    "mavlink",
+    "rtos",
+    "linux",
+    "emblinux",
+    "ros",
+    "sensors",
+    "control",
+    "dsp",
+    "cv",
+    "ml",
+    "ardupilot",
+    "cicd",
+    "docker",
+    "tests"
+   ]
+  },
+  {
+   "title": "Програміст-електронщик",
+   "company": "81 окрема аеромобільна Слобожанська бригада",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/81-okrema-aeromobilna-slobozhanska-brigada-7-go-korpusu-shvidkogo-reaguvannya/vacancies/364615/",
+   "level": "Не указан в названии",
+   "salary": "$500–1250",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "asm",
+    "bash",
+    "stm32",
+    "esp32",
+    "avr",
+    "cortexm",
+    "pic",
+    "riscv",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "ethernet",
+    "ble",
+    "wifi",
+    "lora",
+    "zigbee",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "git",
+    "ide",
+    "oop"
+   ]
+  },
+  {
+   "title": "Embedded-розробник",
+   "company": "81 окрема аеромобільна Слобожанська бригада",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/81-okrema-aeromobilna-slobozhanska-brigada-7-go-korpusu-shvidkogo-reaguvannya/vacancies/364614/",
+   "level": "Не указан в названии",
+   "salary": "$500–1250",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "asm",
+    "bash",
+    "stm32",
+    "esp32",
+    "avr",
+    "cortexm",
+    "pic",
+    "riscv",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "ethernet",
+    "ble",
+    "wifi",
+    "lora",
+    "zigbee",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "emblinux",
+    "drivers",
+    "schematics",
+    "scope",
+    "sensors",
+    "git",
+    "gdb",
+    "ide",
+    "oop"
+   ]
+  },
+  {
+   "title": "Embedded Engineer (C / UAV)",
+   "company": "NDA (DefenceTech)",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-in-tech/vacancies/375279/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "stm32",
+    "cortexm",
+    "tcpip",
+    "mavlink",
+    "rtos",
+    "scope",
+    "cv",
+    "ardupilot",
+    "git",
+    "gdb",
+    "ide"
+   ]
+  },
+  {
+   "title": "Senior DSP Engineer",
+   "company": "Moodro",
+   "cities": "Київ, віддалено",
+   "url": "https://jobs.dou.ua/companies/moodro/vacancies/379867/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "lora",
+    "cellular",
+    "rf",
+    "linux",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "Gyrolab Electronics",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/gyrolab-electronics/vacancies/348401/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "hdl",
+    "stm32",
+    "spi",
+    "i2c",
+    "can",
+    "rtos",
+    "linux",
+    "emblinux",
+    "drivers",
+    "schematics",
+    "pcb",
+    "scope",
+    "solder",
+    "sensors",
+    "git"
+   ]
+  },
+  {
+   "title": "Lead Embedded Firmware Developer",
+   "company": "Stellar Jet",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/stellar-jet/vacancies/378083/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "irq",
+    "mavlink",
+    "rtos",
+    "drivers",
+    "sensors",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded QA Engineer",
+   "company": "Teletactica",
+   "cities": "за кордоном",
+   "url": "https://jobs.dou.ua/companies/teletactica/vacancies/383203/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "rf",
+    "linux",
+    "emblinux"
+   ]
+  },
+  {
+   "title": "Інженер з інтеграції систем зв’язку та відеопередачі (Embedded / Linux / UAV)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/333285/",
+   "level": "Не указан в названии",
+   "salary": "$1500–3000",
+   "skills": [
+    "python",
+    "sbc",
+    "ethernet",
+    "lora",
+    "rf",
+    "tcpip",
+    "linux",
+    "control",
+    "cv",
+    "ardupilot",
+    "crypto"
+   ]
+  },
+  {
+   "title": "Embedded / Ardupilot Engineer (R&D)",
+   "company": "Vyriy Industries",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/vyriy-drone/vacancies/383183/",
+   "level": "Не указан в названии",
+   "salary": "$1800–4400",
+   "skills": [
+    "c",
+    "cpp",
+    "matlab",
+    "uart",
+    "i2c",
+    "can",
+    "gnss",
+    "datasheet",
+    "sensors",
+    "control",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Senior Embedded Engineer (Malevich)",
+   "company": "Ajax Systems",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/336821/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "bash",
+    "stm32",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "rf",
+    "mqtt",
+    "freertos",
+    "rtos",
+    "baremetal",
+    "linux",
+    "emblinux",
+    "scope",
+    "power",
+    "sensors",
+    "cv",
+    "review"
+   ]
+  },
+  {
+   "title": "Embedded QA Engineer",
+   "company": "D1",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/d1/vacancies/383164/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "rf",
+    "schematics"
+   ]
+  },
+  {
+   "title": "Embedded Python Developer",
+   "company": "D1",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/d1/vacancies/383155/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "modbus",
+    "mqtt",
+    "linux",
+    "ros",
+    "cv",
+    "ml"
+   ]
+  },
+  {
+   "title": "Embedded Linux Engineer",
+   "company": "Lemberg Solutions",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/lemberg-solutions/vacancies/368023/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "stm32",
+    "nxp",
+    "sbc",
+    "linux",
+    "emblinux",
+    "kernel"
+   ]
+  },
+  {
+   "title": "Embedded Інженер",
+   "company": "ФСК",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/fsc/vacancies/362337/",
+   "level": "Не указан в названии",
+   "salary": "$1000–2000",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "hdl",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "ethernet",
+    "rf",
+    "tcpip",
+    "linux",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "Embedded/Hardware Engineer (QA Device)",
+   "company": "Ajax Systems",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/370709/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "cortexm",
+    "schematics",
+    "pcb",
+    "cv",
+    "git",
+    "ide"
+   ]
+  },
+  {
+   "title": "Tech Lead (Tablet)",
+   "company": "Everstar",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/364183/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "uart",
+    "spi",
+    "i2c",
+    "usb",
+    "mqtt",
+    "linux",
+    "schematics",
+    "sensors"
+   ]
+  },
+  {
+   "title": "Senior Embedded Engineer (Malevіch)",
+   "company": "Ajax Systems",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/376727/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "bash",
+    "stm32",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "rf",
+    "mqtt",
+    "freertos",
+    "rtos",
+    "baremetal",
+    "linux",
+    "emblinux",
+    "scope",
+    "power",
+    "cv",
+    "review"
+   ]
+  },
+  {
+   "title": "Senior Embedded developer (UAV)",
+   "company": "Frontline Robotics",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/frontline/vacancies/369662/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "avr",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "tcpip",
+    "freertos",
+    "rtos",
+    "linux",
+    "schematics",
+    "scope",
+    "sensors",
+    "motors",
+    "control",
+    "dsp",
+    "ide"
+   ]
+  },
+  {
+   "title": "Embedded & Quality Lead of Manufacturing",
+   "company": "Pai Defence",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/paidefence/vacancies/376610/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "c",
+    "stm32",
+    "esp32",
+    "rf",
+    "linux",
+    "emblinux",
+    "pcb",
+    "scope",
+    "solder",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "UAV Systems Engineer (RF & Video Links)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/326945/",
+   "level": "Не указан в названии",
+   "salary": "$2000–3500",
+   "skills": [
+    "lora",
+    "rf",
+    "solder",
+    "datasheet",
+    "motors",
+    "control",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Software Development Engineer in Test (Embedded Systems)",
+   "company": "Everstar",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/372557/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "usb",
+    "ble",
+    "wifi",
+    "lora",
+    "linux",
+    "scope",
+    "datasheet",
+    "git",
+    "gdb",
+    "cicd",
+    "docker",
+    "tests",
+    "review",
+    "oop",
+    "ai"
+   ]
+  },
+  {
+   "title": "Firmware Engineer",
+   "company": "Edgerun",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/edgerun/vacancies/383063/",
+   "level": "Не указан в названии",
+   "salary": "$5000–7000",
+   "skills": [
+    "c",
+    "esp32",
+    "can",
+    "usb",
+    "ble",
+    "drivers",
+    "power",
+    "sensors",
+    "motors",
+    "control",
+    "ml",
+    "ota"
+   ]
+  },
+  {
+   "title": "Embedded Systems Engineer (R&D)",
+   "company": "Deftak",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/deftak/vacancies/375419/",
+   "level": "Не указан в названии",
+   "salary": "$3000",
+   "skills": [
+    "cpp",
+    "stm32",
+    "baremetal",
+    "cmake",
+    "review",
+    "oop"
+   ]
+  },
+  {
+   "title": "Middle Embedded QA Engineer (Firmware)",
+   "company": "Eleven",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/eleven/vacancies/383018/",
+   "level": "Middle",
+   "salary": "",
+   "skills": [
+    "python",
+    "uart",
+    "spi",
+    "i2c",
+    "ethernet",
+    "rf",
+    "tcpip",
+    "mqtt",
+    "linux",
+    "schematics",
+    "scope",
+    "datasheet",
+    "git"
+   ]
+  },
+  {
+   "title": "Embedded Support & Maintenance Engineer",
+   "company": "Pai Defence",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/paidefence/vacancies/372818/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "bash",
+    "stm32",
+    "esp32",
+    "sbc",
+    "rf",
+    "tcpip",
+    "linux",
+    "datasheet",
+    "docker"
+   ]
+  },
+  {
+   "title": "Embedded QA Engineer",
+   "company": "Eleven",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/eleven/vacancies/383003/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "schematics"
+   ]
+  },
+  {
+   "title": "Computer Vision, Navigation RnD Engineer",
+   "company": "Warbirds",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/warbirds-boiovi-ptahi-ukraini/vacancies/382927/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "datasheet",
+    "sensors",
+    "cv",
+    "ardupilot",
+    "git"
+   ]
+  },
+  {
+   "title": "Embedded engineer / Розробник вбудованих систем для НРК",
+   "company": "427-а окрема бригада безпілотних систем Рарог",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/427-i-okremii-polk-bezpilotnih-sistem-rarog/vacancies/370840/",
+   "level": "Не указан в названии",
+   "salary": "$1100–2800",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "nrf",
+    "avr",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "timers",
+    "irq",
+    "freertos",
+    "rtos",
+    "linux",
+    "ros",
+    "schematics",
+    "scope",
+    "datasheet",
+    "sensors",
+    "motors",
+    "git"
+   ]
+  },
+  {
+   "title": "Device Pentest Engineer / Vulnerability Researcher (IoT, Embedded, RF)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/382916/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "asm",
+    "cortexm",
+    "riscv",
+    "uart",
+    "spi",
+    "i2c",
+    "ble",
+    "wifi",
+    "lora",
+    "cellular",
+    "rf",
+    "mqtt",
+    "gnss",
+    "zigbee",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "emblinux",
+    "uboot",
+    "scope",
+    "solder",
+    "datasheet",
+    "dsp",
+    "crypto",
+    "gdb",
+    "review",
+    "ota"
+   ]
+  },
+  {
+   "title": "Embedded Linux Engineer (R&D)",
+   "company": "Vyriy Industries",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/vyriy-drone/vacancies/382905/",
+   "level": "Не указан в названии",
+   "salary": "$1800–3500",
+   "skills": [
+    "cortexm",
+    "sbc",
+    "jetson",
+    "soc",
+    "uart",
+    "spi",
+    "i2c",
+    "usb",
+    "ethernet",
+    "mipi",
+    "linux",
+    "emblinux",
+    "uboot",
+    "cv",
+    "ardupilot",
+    "crypto",
+    "ota"
+   ]
+  },
+  {
+   "title": "Senior Computer Vision Engineer (Embedded Linux / NVIDIA Jetson)",
+   "company": "GIS- Point Software",
+   "cities": "Львів, за кордоном, віддалено",
+   "url": "https://jobs.dou.ua/companies/gis-point-software/vacancies/382901/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "jetson",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "sensors",
+    "cv",
+    "ml",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Senior Computer Vision Engineer (Embedded Linux / NVIDIA Jetson)",
+   "company": "GIS- Point Software",
+   "cities": "Львів, за кордоном, віддалено",
+   "url": "https://jobs.dou.ua/companies/gis-point-software/vacancies/382897/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "jetson",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "sensors",
+    "cv",
+    "ml",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "Arm Drones",
+   "cities": "Хмельницький",
+   "url": "https://jobs.dou.ua/companies/arm-drones/vacancies/366749/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "avr",
+    "uart",
+    "i2c",
+    "can",
+    "lora",
+    "rf",
+    "mqtt",
+    "gnss",
+    "schematics",
+    "pcb",
+    "solder",
+    "datasheet",
+    "sensors",
+    "motors",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "ITExpert",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/itexpert-recruitment-agency/vacancies/382877/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "rtos",
+    "linux",
+    "emblinux"
+   ]
+  },
+  {
+   "title": "Control Systems R&D Engineer (UAV)",
+   "company": "Warbirds",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/warbirds-boiovi-ptahi-ukraini/vacancies/372795/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "matlab",
+    "sensors",
+    "control",
+    "tests"
+   ]
+  },
+  {
+   "title": "Інженер цифрової електроніки / Embedded програміст",
+   "company": "Лють FPV",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/lyut-fpv/vacancies/366735/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "avr",
+    "uart",
+    "spi",
+    "i2c",
+    "adc",
+    "timers",
+    "dma",
+    "drivers",
+    "schematics",
+    "pcb",
+    "scope",
+    "datasheet",
+    "sensors",
+    "git",
+    "gcc",
+    "gdb",
+    "ide"
+   ]
+  },
+  {
+   "title": "Middle Embedded Engineer",
+   "company": "Лють FPV",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/lyut-fpv/vacancies/354134/",
+   "level": "Middle",
+   "salary": "$1300–2200",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "avr",
+    "uart",
+    "spi",
+    "i2c",
+    "usb",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "modbus",
+    "gnss",
+    "mavlink",
+    "rtos",
+    "baremetal",
+    "drivers",
+    "schematics",
+    "scope",
+    "power",
+    "sensors",
+    "dsp",
+    "gdb",
+    "ide"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "company": "The Fourth Law",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/thefourthlaw-ai/vacancies/382785/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "rust",
+    "bash",
+    "stm32",
+    "cortexm",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "dma",
+    "irq",
+    "ethernet",
+    "mipi",
+    "mavlink",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "baremetal",
+    "linux",
+    "emblinux",
+    "drivers",
+    "scope",
+    "solder",
+    "datasheet",
+    "sensors",
+    "cv",
+    "ardupilot",
+    "git",
+    "gdb",
+    "ide",
+    "ota"
+   ]
+  },
+  {
+   "title": "C++ Embedded Developer (MilTech)",
+   "company": "talanovyti (recruitment agency)",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/talanovyti-agency/vacancies/364053/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "stm32",
+    "esp32",
+    "uart",
+    "spi",
+    "i2c",
+    "timers",
+    "gnss",
+    "mavlink",
+    "freertos",
+    "rtos",
+    "baremetal",
+    "sensors",
+    "control",
+    "cv",
+    "git",
+    "cmake",
+    "tests",
+    "oop"
+   ]
+  },
+  {
+   "title": "Firmware Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/379935/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "rf",
+    "drivers",
+    "git"
+   ]
+  },
+  {
+   "title": "DSP Engineer (Navigation & Radars)",
+   "company": "Everstar",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/379921/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "hdl",
+    "rf",
+    "datasheet",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Програміст НРК",
+   "company": "429 окрема бригада безпілотних систем «АХІЛЛЕС»",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/achilles_429brigade/vacancies/332468/",
+   "level": "Не указан в названии",
+   "salary": "$1200–3000",
+   "skills": [
+    "linux"
+   ]
+  },
+  {
+   "title": "Autopilot R&D Engineer",
+   "company": "Twist Robotics",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/twist-robotics/vacancies/382724/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "matlab",
+    "control",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "DSP / Digital Communications Research Engineer",
+   "company": "Moodro",
+   "cities": "Київ, віддалено",
+   "url": "https://jobs.dou.ua/companies/moodro/vacancies/382713/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "cellular",
+    "rf",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Applications Lead",
+   "company": "Swarmer",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/swarmer/vacancies/363833/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "linux"
+   ]
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "NDA (Defence Tech Company)",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/nda-defence-tech-company/vacancies/382664/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "ethernet",
+    "rf",
+    "tcpip",
+    "gnss",
+    "mavlink",
+    "rtos",
+    "linux",
+    "emblinux",
+    "kernel",
+    "drivers",
+    "scope",
+    "solder",
+    "datasheet",
+    "power",
+    "sensors",
+    "motors",
+    "dsp",
+    "git",
+    "gdb",
+    "review"
+   ]
+  },
+  {
+   "title": "Embedded QA Engineer (Radars)",
+   "company": "Everstar",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/379558/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "stm32",
+    "cortexm",
+    "timers",
+    "irq",
+    "mqtt",
+    "schematics",
+    "scope",
+    "gdb",
+    "ide",
+    "cicd",
+    "oop"
+   ]
+  },
+  {
+   "title": "Embedded C/C++ Developer",
+   "company": "Stellar Jet",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/stellar-jet/vacancies/304425/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "dma",
+    "irq",
+    "ethernet",
+    "wifi",
+    "mavlink",
+    "sensors",
+    "ardupilot",
+    "cmake"
+   ]
+  },
+  {
+   "title": "Embedded Engineer (ATE)",
+   "company": "KRAY",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/kray/vacancies/360346/",
+   "level": "Не указан в названии",
+   "salary": "$1000–1500",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "adc",
+    "timers",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "gdb",
+    "ide"
+   ]
+  },
+  {
+   "title": "Embedded-розробник",
+   "company": "81 окрема аеромобільна Слобожанська бригада",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/81-okrema-aeromobilna-slobozhanska-brigada-7-go-korpusu-shvidkogo-reaguvannya/vacancies/364102/",
+   "level": "Не указан в названии",
+   "salary": "$500–1250",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "asm",
+    "bash",
+    "stm32",
+    "esp32",
+    "avr",
+    "cortexm",
+    "pic",
+    "riscv",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "ethernet",
+    "ble",
+    "wifi",
+    "lora",
+    "zigbee",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "emblinux",
+    "drivers",
+    "schematics",
+    "scope",
+    "sensors",
+    "git",
+    "gdb",
+    "ide",
+    "oop"
+   ]
+  },
+  {
+   "title": "Senior Embedded Firmware Engineer",
+   "company": "Infineon Technologies",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/infineon-technologies/vacancies/375854/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "asm",
+    "cortexm",
+    "spi",
+    "can",
+    "irq",
+    "uboot",
+    "drivers",
+    "crypto"
+   ]
+  },
+  {
+   "title": "C Embedded Engineer",
+   "company": "SQUAD",
+   "cities": "Київ, Львів, за кордоном, віддалено",
+   "url": "https://jobs.dou.ua/companies/squad/vacancies/382615/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "timers",
+    "irq",
+    "mqtt",
+    "rtos",
+    "baremetal",
+    "drivers",
+    "scope",
+    "git",
+    "cmake",
+    "gcc",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Staff Embedded Software Engineer — Automotive",
+   "company": "Infineon Technologies",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/infineon-technologies/vacancies/382611/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "c",
+    "cortexm",
+    "drivers",
+    "safety",
+    "tests"
+   ]
+  },
+  {
+   "title": "Інженер з моделювання та валідації динаміки польоту БпЛА",
+   "company": "Warbirds",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/warbirds-boiovi-ptahi-ukraini/vacancies/372800/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "matlab",
+    "sensors",
+    "motors",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Middle Embedded UAV C++ Developer",
+   "company": "AirUnit",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/airunit/vacancies/382583/",
+   "level": "Middle",
+   "salary": "$3300–5500",
+   "skills": [
+    "cpp",
+    "python",
+    "rf",
+    "linux",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Інженер з тестування вбудованих систем (військова служба)",
+   "company": "ЦМТР",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/tscafu/vacancies/382579/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "bash",
+    "jetson",
+    "uart",
+    "usb",
+    "mipi",
+    "tcpip",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "datasheet",
+    "cv",
+    "crypto",
+    "git",
+    "cicd",
+    "docker",
+    "tests"
+   ]
+  },
+  {
+   "title": "Embedded / Robotics Software Engineer (контракт або мобілізація)",
+   "company": "HRAVITY",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/hravity/vacancies/382566/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "jetson",
+    "uart",
+    "can",
+    "ethernet",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "ros",
+    "sensors",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Senior Ardupilot/ Arduplane Engineer",
+   "company": "UFORCE",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/uforce/vacancies/382553/",
+   "level": "Senior",
+   "salary": "$3500–5000",
+   "skills": [
+    "c",
+    "cpp",
+    "gnss",
+    "sensors",
+    "control",
+    "ardupilot",
+    "tests"
+   ]
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "KRAY",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/kray/vacancies/368458/",
+   "level": "Не указан в названии",
+   "salary": "$1000–1500",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "modbus",
+    "ble",
+    "wifi",
+    "rtos",
+    "linux",
+    "emblinux",
+    "uboot",
+    "schematics",
+    "scope",
+    "power",
+    "gdb",
+    "ide",
+    "ota"
+   ]
+  },
+  {
+   "title": "DSP engineer (Київ, Львів)",
+   "company": "D1",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/d1/vacancies/363178/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "rf",
+    "datasheet",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Control Engineer",
+   "company": "The Fourth Law",
+   "cities": "Київ, Львів, Івано-Франківськ, віддалено",
+   "url": "https://jobs.dou.ua/companies/thefourthlaw-ai/vacancies/375585/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "sensors",
+    "control",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Інженер з налаштування БПЛА (ArduPilot Engineer)",
+   "company": "Svarock",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/svarock/vacancies/359585/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "matlab",
+    "gnss",
+    "sensors",
+    "control",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "RF Engineer | Moodro Innovation Hub",
+   "company": "Moodro",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/moodro/vacancies/354307/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "matlab",
+    "stm32",
+    "sbc",
+    "rf"
+   ]
+  },
+  {
+   "title": "QA Engineer (Embedded Hardware)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/379367/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "stm32",
+    "esp32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "usb",
+    "ethernet",
+    "schematics",
+    "scope",
+    "solder",
+    "datasheet",
+    "cv"
+   ]
+  },
+  {
+   "title": "Embedded Test Engineer (Senior / Middle)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/379369/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "python",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "rf",
+    "linux",
+    "schematics",
+    "scope",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "Embedded Test Engineer (Junior)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/379371/",
+   "level": "Junior / Trainee",
+   "salary": "",
+   "skills": [
+    "python",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "rf",
+    "linux",
+    "schematics",
+    "scope",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "Embedded Engineer",
+   "company": "Mobile Soft",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/mobile-soft/vacancies/382499/",
+   "level": "Не указан в названии",
+   "salary": "від $1300",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rtos",
+    "drivers",
+    "schematics",
+    "pcb",
+    "scope",
+    "solder",
+    "datasheet",
+    "git"
+   ]
+  },
+  {
+   "title": "QA Engineer (Embedded)",
+   "company": "Eleven",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/eleven/vacancies/382468/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "schematics"
+   ]
+  },
+  {
+   "title": "Embedded Audio Engineer",
+   "company": "ЦМТР",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/tscafu/vacancies/382408/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "avr",
+    "sbc",
+    "jetson",
+    "solder",
+    "sensors",
+    "git"
+   ]
+  },
+  {
+   "title": "Technical Support Engineer (UAV / БпЛА)",
+   "company": "AUDM",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/association-of-ukrainian-defense-manufacturers/vacancies/382401/",
+   "level": "Не указан в названии",
+   "salary": "$1350–1550",
+   "skills": [
+    "rf",
+    "schematics",
+    "solder"
+   ]
+  },
+  {
+   "title": "Інженер-розробник вбудованих систем на базі ОС Linux",
+   "company": "ЦМТР",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/tscafu/vacancies/382399/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "nxp",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "drivers",
+    "schematics",
+    "scope",
+    "cv",
+    "git"
+   ]
+  },
+  {
+   "title": "Senior/Middle FPGA Engineer :: R&D thermal cameras platform",
+   "company": "The Fourth Law",
+   "cities": "Київ, Львів, Івано-Франківськ, віддалено",
+   "url": "https://jobs.dou.ua/companies/thefourthlaw-ai/vacancies/382380/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "hdl",
+    "soc",
+    "uart",
+    "spi",
+    "i2c",
+    "dma",
+    "ethernet",
+    "mipi",
+    "linux",
+    "emblinux",
+    "kernel",
+    "drivers",
+    "schematics",
+    "scope",
+    "datasheet",
+    "sensors",
+    "cv",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Embedded C/С++ Developer",
+   "company": "Fire Point",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/fire-point/vacancies/348549/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "dma",
+    "irq",
+    "ethernet",
+    "wifi",
+    "mavlink",
+    "sensors",
+    "ardupilot",
+    "cmake"
+   ]
+  },
+  {
+   "title": "Інженер з розробки антен",
+   "company": "Fire Point",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/fire-point/vacancies/348575/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "rf",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "FPGA Developer",
+   "company": "Fire Point",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/fire-point/vacancies/348552/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "hdl",
+    "matlab",
+    "rtos",
+    "linux",
+    "schematics",
+    "pcb",
+    "datasheet",
+    "sensors",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Senior\\Lead Linux Kernel Engineer",
+   "company": "The Fourth Law",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/thefourthlaw-ai/vacancies/382273/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "sbc",
+    "soc",
+    "i2c",
+    "mipi",
+    "linux",
+    "emblinux",
+    "kernel",
+    "drivers",
+    "datasheet",
+    "sensors",
+    "cv"
+   ]
+  },
+  {
+   "title": "Embedded Systems & Electronics Engineer",
+   "company": "AI Armaments",
+   "cities": "Київ, віддалено",
+   "url": "https://jobs.dou.ua/companies/ai-armaments/vacancies/382267/",
+   "level": "Не указан в названии",
+   "salary": "від $2000",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "pcb",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "Senior C Engineer (Linux Kernel)",
+   "company": "Capgemini Engineering",
+   "cities": "Київ, Львів, Одеса, Рівне, віддалено",
+   "url": "https://jobs.dou.ua/companies/capgemini-engineering/vacancies/382200/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "asm",
+    "cortexm",
+    "linux",
+    "kernel",
+    "drivers",
+    "review"
+   ]
+  },
+  {
+   "title": "Baremetal Embeded Engineer",
+   "company": "Everstar",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/378886/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "stm32",
+    "esp32",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "rtos",
+    "baremetal",
+    "uboot",
+    "scope",
+    "dsp",
+    "git"
+   ]
+  },
+  {
+   "title": "Embedded engineer",
+   "company": "Лють FPV",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/lyut-fpv/vacancies/295680/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "hdl",
+    "stm32",
+    "ros",
+    "sensors",
+    "cv",
+    "ml",
+    "git",
+    "docker",
+    "review"
+   ]
+  },
+  {
+   "title": "PLC Engineer (Allen-Bradley / Rockwell)",
+   "company": "BigTree108",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/bigtree108/vacancies/382188/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "ethernet",
+    "modbus",
+    "cv"
+   ]
+  },
+  {
+   "title": "Інженер-програміст (Embedded / C++) м. Чернівці",
+   "company": "Contra Drone",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/contra-drone/vacancies/382176/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rtos",
+    "linux",
+    "ros",
+    "sensors",
+    "git"
+   ]
+  },
+  {
+   "title": "Embedded QA Engineer",
+   "company": "Esper Bionics",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/esper-bionics/vacancies/382174/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "stm32",
+    "nrf",
+    "uart",
+    "spi",
+    "i2c",
+    "adc",
+    "ble",
+    "mqtt",
+    "linux",
+    "scope",
+    "solder",
+    "power",
+    "sensors",
+    "motors",
+    "git",
+    "gdb",
+    "cicd",
+    "tests",
+    "ota"
+   ]
+  },
+  {
+   "title": "FPGA Engineer (Trainee / Junior / Middle / Strong Middle)",
+   "company": "InCode",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/incode/vacancies/382087/",
+   "level": "Middle",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "hdl",
+    "stm32",
+    "soc",
+    "dma",
+    "rf",
+    "linux",
+    "emblinux",
+    "datasheet",
+    "dsp",
+    "git",
+    "gcc",
+    "review"
+   ]
+  },
+  {
+   "title": "Embedded/C++ Software Developer",
+   "company": "Everstar",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/378735/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "uart",
+    "spi",
+    "adc",
+    "dma",
+    "baremetal",
+    "linux",
+    "drivers",
+    "scope",
+    "ardupilot",
+    "git",
+    "cmake",
+    "oop"
+   ]
+  },
+  {
+   "title": "Embedded Developer",
+   "company": "Everstar",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/379195/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "stm32",
+    "cortexm",
+    "uart",
+    "spi",
+    "can",
+    "tcpip",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "solder",
+    "sensors",
+    "ardupilot",
+    "git",
+    "cmake",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Embedded / Flight Software Engineer (Ada/SPARK інженер)",
+   "company": "Lavriv, Sole Proprietor (Ukraine)",
+   "cities": "Івано-Франківськ, віддалено",
+   "url": "https://jobs.dou.ua/companies/fop-lavriv/vacancies/372827/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "timers",
+    "dma",
+    "irq",
+    "gnss",
+    "drivers",
+    "sensors",
+    "control",
+    "dsp",
+    "safety",
+    "gcc"
+   ]
+  },
+  {
+   "title": "Senior Storage Software Engineer (Linux/C)",
+   "company": "Sombra",
+   "cities": "Київ, Львів, Івано-Франківськ, за кордоном, віддалено",
+   "url": "https://jobs.dou.ua/companies/sombra/vacancies/378030/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "mipi",
+    "tcpip",
+    "linux",
+    "kernel",
+    "drivers"
+   ]
+  },
+  {
+   "title": "Senior/Middle FPGA Engineer :: R&D thermal cameras platform",
+   "company": "The Fourth Law",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/thefourthlaw-ai/vacancies/381995/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "hdl",
+    "soc",
+    "uart",
+    "spi",
+    "i2c",
+    "dma",
+    "ethernet",
+    "mipi",
+    "linux",
+    "emblinux",
+    "kernel",
+    "drivers",
+    "schematics",
+    "scope",
+    "datasheet",
+    "sensors",
+    "cv",
+    "gdb"
+   ]
+  },
+  {
+   "title": "GNC (UAV)/Flight Control Engineer",
+   "company": "Airlogix",
+   "cities": "Київ, Харків, Дніпро, Одеса, віддалено",
+   "url": "https://jobs.dou.ua/companies/airlogix/vacancies/370107/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "matlab",
+    "gnss",
+    "ros",
+    "sensors",
+    "control",
+    "dsp",
+    "ardupilot",
+    "tests"
+   ]
+  },
+  {
+   "title": "Embedded System Engineer (Linux)",
+   "company": "Airlogix",
+   "cities": "Київ, Харків, Дніпро, Одеса, віддалено",
+   "url": "https://jobs.dou.ua/companies/airlogix/vacancies/340486/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "esp32",
+    "avr",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rtos",
+    "linux",
+    "schematics",
+    "datasheet",
+    "tests"
+   ]
+  },
+  {
+   "title": "Embedded Engineer (UAV)",
+   "company": "Buntar Aerospace",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/buntar-aerospace/vacancies/366669/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "cortexm",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "ethernet",
+    "gnss",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "ros",
+    "datasheet",
+    "sensors",
+    "control",
+    "cv",
+    "ardupilot",
+    "git",
+    "cmake",
+    "docker"
+   ]
+  },
+  {
+   "title": "Інженер-розробник FPGA",
+   "company": "Око Камера",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/oko-camera/vacancies/280447/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "hdl",
+    "ethernet",
+    "schematics",
+    "datasheet",
+    "sensors"
+   ]
+  },
+  {
+   "title": "Embedded developer",
+   "company": "Miltech NDA",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/miltech-nda/vacancies/284806/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "mavlink",
+    "solder",
+    "datasheet",
+    "motors",
+    "control",
+    "cv",
+    "git",
+    "ide"
+   ]
+  },
+  {
+   "title": "Embedded-інженер AdruPilot",
+   "company": "Miltech NDA",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/miltech-nda/vacancies/323723/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "mavlink",
+    "linux",
+    "datasheet",
+    "sensors",
+    "ardupilot",
+    "git"
+   ]
+  },
+  {
+   "title": "Інженер з розробки та інтеграції БПЛА (ArduPilot)",
+   "company": "Miltech NDA",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/miltech-nda/vacancies/366959/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "ethernet",
+    "gnss",
+    "mavlink",
+    "solder",
+    "datasheet",
+    "sensors",
+    "control",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "ArduPlane Engineer (UAV)",
+   "company": "Miltech NDA",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/miltech-nda/vacancies/318734/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "gnss",
+    "sensors",
+    "control",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "company": "ITExpert",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/itexpert-recruitment-agency/vacancies/381845/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "bash",
+    "hdl",
+    "cortexm",
+    "soc",
+    "uart",
+    "spi",
+    "i2c",
+    "timers",
+    "dma",
+    "irq",
+    "rf",
+    "tcpip",
+    "rtos",
+    "baremetal",
+    "linux",
+    "drivers",
+    "scope",
+    "power",
+    "gcc",
+    "gdb",
+    "ide"
+   ]
+  },
+  {
+   "title": "QA\\QC Embedded Hardware Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/377452/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "sbc",
+    "uart",
+    "spi",
+    "i2c",
+    "schematics",
+    "scope",
+    "datasheet",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Manual QA Engineer (Embedded / UAV)",
+   "company": "Warbirds",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/warbirds-boiovi-ptahi-ukraini/vacancies/333520/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "sbc",
+    "mqtt",
+    "linux",
+    "control"
+   ]
+  },
+  {
+   "title": "Embedded / Firmware Engineer (дрони, MCU, Raspberry Pi) — Middle / Senior",
+   "company": "NGO Umbrella",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nvo-sil-oboroni/vacancies/381673/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "rust",
+    "stm32",
+    "esp32",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "adc",
+    "timers",
+    "dma",
+    "irq",
+    "rf",
+    "gnss",
+    "mavlink",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "baremetal",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "drivers",
+    "schematics",
+    "pcb",
+    "datasheet",
+    "power",
+    "sensors",
+    "ardupilot",
+    "crypto",
+    "git",
+    "cmake",
+    "cicd",
+    "tests"
+   ]
+  },
+  {
+   "title": "Software Engineer: системи управління та зв’язку (C2, Web + Embedded) — Middle / Senior",
+   "company": "NGO Umbrella",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nvo-sil-oboroni/vacancies/381672/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "rust",
+    "sbc",
+    "jetson",
+    "rf",
+    "tcpip",
+    "mqtt",
+    "mavlink",
+    "linux",
+    "ros",
+    "datasheet",
+    "cv",
+    "crypto",
+    "git",
+    "cicd",
+    "docker",
+    "ota"
+   ]
+  },
+  {
+   "title": "Link Integration Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/378458/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "lora",
+    "rf",
+    "tcpip",
+    "linux",
+    "datasheet",
+    "cv",
+    "crypto"
+   ]
+  },
+  {
+   "title": "Embedded Integration Engineer",
+   "company": "The Fourth Law",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/thefourthlaw-ai/vacancies/381662/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "bash",
+    "sbc",
+    "uart",
+    "i2c",
+    "ethernet",
+    "mipi",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "solder",
+    "datasheet",
+    "sensors",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Інженер з робототехніĸи (UAV/UAS)",
+   "company": "Frontline Robotics",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/frontline/vacancies/376356/",
+   "level": "Не указан в названии",
+   "salary": "$4000–6000",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "mavlink",
+    "control",
+    "ardupilot",
+    "tests"
+   ]
+  },
+  {
+   "title": "Software Engineering Lead",
+   "company": "Code&Care",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/code-and-care/vacancies/381561/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": [
+    "ros",
+    "sensors",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded Rust Engineer",
+   "company": "Mobilunity",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/mobilunity/vacancies/381537/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "rust",
+    "cortexm",
+    "riscv",
+    "can",
+    "irq",
+    "ble",
+    "cellular",
+    "schematics",
+    "scope",
+    "power",
+    "safety",
+    "cicd",
+    "tests",
+    "review",
+    "ai"
+   ]
+  },
+  {
+   "title": "Інженер-розробник електроніки (Hardware Engineer)",
+   "company": "Warbirds",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/warbirds-boiovi-ptahi-ukraini/vacancies/373743/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "soc",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "timers",
+    "ethernet",
+    "mipi",
+    "rf",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "schematics",
+    "pcb",
+    "solder",
+    "datasheet",
+    "power",
+    "sensors",
+    "cv"
+   ]
+  },
+  {
+   "title": "Інженер-програміст мікроконтролерів та мікрокомп’ютерів (ArduPilot, схемотехніка)",
+   "company": "429 окрема бригада безпілотних систем «АХІЛЛЕС»",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/achilles_429brigade/vacancies/334798/",
+   "level": "Не указан в названии",
+   "salary": "$500–2800",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "sbc",
+    "gnss",
+    "mavlink",
+    "schematics",
+    "solder",
+    "power",
+    "sensors",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "company": "429 окрема бригада безпілотних систем «АХІЛЛЕС»",
+   "cities": "",
+   "url": "https://jobs.dou.ua/companies/achilles_429brigade/vacancies/339056/",
+   "level": "Не указан в названии",
+   "salary": "$1200–2800",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "esp32",
+    "avr",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "timers",
+    "irq",
+    "ethernet",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "schematics",
+    "pcb",
+    "scope",
+    "datasheet",
+    "ardupilot",
+    "git"
+   ]
+  },
+  {
+   "title": "Embedded Systems Engineer",
+   "company": "Vector Capacity",
+   "cities": "Луцьк",
+   "url": "https://jobs.dou.ua/companies/vector-capacity/vacancies/355016/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "uart",
+    "spi",
+    "i2c",
+    "tcpip",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "solder",
+    "datasheet",
+    "power",
+    "sensors"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer (C language)",
+   "company": "Deviark",
+   "cities": "Львів, Таллінн (Естонія), віддалено",
+   "url": "https://jobs.dou.ua/companies/deviark/vacancies/338137/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "uart",
+    "i2c",
+    "adc",
+    "rtos",
+    "baremetal",
+    "drivers",
+    "schematics",
+    "power",
+    "control",
+    "git",
+    "gdb",
+    "review"
+   ]
+  },
+  {
+   "title": "Firmware Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/361992/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "cortexm",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "adc",
+    "timers",
+    "freertos",
+    "rtos",
+    "zephyr",
+    "linux",
+    "schematics",
+    "pcb",
+    "datasheet",
+    "dsp",
+    "git"
+   ]
+  },
+  {
+   "title": "Senior Embedded Engineer",
+   "company": "Elvatech",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/elvatech/vacancies/377179/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "nxp",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rtos",
+    "baremetal",
+    "schematics",
+    "scope",
+    "datasheet",
+    "motors",
+    "dsp",
+    "gdb",
+    "ide"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer (Київ)",
+   "company": "Airlogix",
+   "cities": "Київ, Харків, Дніпро, Одеса",
+   "url": "https://jobs.dou.ua/companies/airlogix/vacancies/351958/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "mavlink",
+    "rtos",
+    "schematics",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "Інженер-конструктор, 3D-візуалізатор",
+   "company": "Aravia Embedded Technology",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/aravia-embedded-technology/vacancies/381416/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": []
+  },
+  {
+   "title": "Інженер-програміст C (мова)",
+   "company": "Frontline Robotics",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/frontline/vacancies/381402/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "uart",
+    "spi",
+    "can",
+    "adc",
+    "timers",
+    "dsp",
+    "cv"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer (Київ, гібрид)",
+   "company": "Airlogix",
+   "cities": "Київ, Харків, Дніпро",
+   "url": "https://jobs.dou.ua/companies/airlogix/vacancies/356130/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "rtos",
+    "datasheet",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Embedded / Electronics Engineer (Cameras, STM32, Edge Devices)",
+   "company": "NORDA Dynamics",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/norda-dynamics/vacancies/366456/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "stm32",
+    "cortexm",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "mipi",
+    "mavlink",
+    "linux",
+    "kernel",
+    "drivers",
+    "schematics",
+    "datasheet",
+    "sensors",
+    "control",
+    "cv"
+   ]
+  },
+  {
+   "title": "Інженер-конструктор електротехніка/електроніка",
+   "company": "Kvertus",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/kvertus/vacancies/381319/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "uart",
+    "can",
+    "ethernet",
+    "rf",
+    "schematics",
+    "pcb",
+    "datasheet",
+    "power"
+   ]
+  },
+  {
+   "title": "Senior UAV Systems Engineer / Senior Embedded & UAV Systems Engineer",
+   "company": "DroneControl",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/drone-control/vacancies/372391/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "cortexm",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "ethernet",
+    "gnss",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "datasheet",
+    "sensors",
+    "control",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Embedded Firmware Engineer",
+   "company": "Lemberg Solutions",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/lemberg-solutions/vacancies/339094/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "cortexm",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "ble",
+    "wifi",
+    "cellular",
+    "mqtt",
+    "gnss",
+    "rtos",
+    "baremetal",
+    "schematics",
+    "scope"
+   ]
+  },
+  {
+   "title": "Middle/Senior Embedded Engineer",
+   "company": "Infozahyst",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/infozahyst/vacancies/373982/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "asm",
+    "hdl",
+    "stm32",
+    "avr",
+    "cortexm",
+    "pic",
+    "rf",
+    "tcpip",
+    "rtos",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "schematics",
+    "scope",
+    "dsp",
+    "git",
+    "cmake",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Software Engineer (Embedded C/C++)",
+   "company": "Bavovna Defence",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/bavovna-defence/vacancies/366661/",
+   "level": "Не указан в названии",
+   "salary": "$1500–4000",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "hdl",
+    "matlab",
+    "stm32",
+    "rf",
+    "datasheet",
+    "dsp",
+    "git"
+   ]
+  },
+  {
+   "title": "Lead Engineer / Tech Lead / Головний конструктор",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/376275/",
+   "level": "Lead / Principal / Architect",
+   "salary": "",
+   "skills": []
+  },
+  {
+   "title": "Senior Embedded QA Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/376296/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "python",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "rf",
+    "linux",
+    "scope",
+    "datasheet",
+    "tests"
+   ]
+  },
+  {
+   "title": "UAV Engineer (Інженер з інтеграції БПЛА)",
+   "company": "Intelic",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/intelic/vacancies/376948/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "sbc",
+    "jetson",
+    "gnss",
+    "mavlink",
+    "control",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Senior Firmware Engineer",
+   "company": "WowCube",
+   "cities": "віддалено",
+   "url": "https://jobs.dou.ua/companies/wowcube/vacancies/381167/",
+   "level": "Senior",
+   "salary": "$5500–6500",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "rust",
+    "cortexm",
+    "soc",
+    "dma",
+    "irq",
+    "ble",
+    "rf",
+    "mqtt",
+    "rtos",
+    "drivers",
+    "schematics",
+    "scope",
+    "datasheet",
+    "power",
+    "tests",
+    "ai"
+   ]
+  },
+  {
+   "title": "Програміст мікроконтролерів (Embedded Developer)",
+   "company": "Air3F",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/air-3f/vacancies/381155/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "esp32",
+    "avr",
+    "cortexm",
+    "pic",
+    "riscv",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "adc",
+    "timers",
+    "ble",
+    "wifi",
+    "lora",
+    "zigbee",
+    "rtos",
+    "linux",
+    "emblinux",
+    "schematics",
+    "scope",
+    "sensors",
+    "motors",
+    "gdb"
+   ]
+  },
+  {
+   "title": "Embedded/Hardware Engineer",
+   "company": "Ajax Systems",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/381144/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "python",
+    "sbc",
+    "tcpip",
+    "drivers",
+    "pcb",
+    "scope",
+    "solder",
+    "datasheet",
+    "dsp",
+    "cv",
+    "git",
+    "oop"
+   ]
+  },
+  {
+   "title": "Senior GNC Engineer / UAV Integration Lead",
+   "company": "Vernius Systems",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/vernius-systems/vacancies/375567/",
+   "level": "Lead / Principal / Architect",
+   "salary": "$6000–9000",
+   "skills": [
+    "c",
+    "cpp",
+    "mavlink",
+    "sensors",
+    "control",
+    "dsp",
+    "ardupilot",
+    "tests"
+   ]
+  },
+  {
+   "title": "Інженер-програміст з авіоніки // Avionic software engineer",
+   "company": "NORDA Dynamics",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/norda-dynamics/vacancies/374163/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "solder",
+    "sensors",
+    "control",
+    "dsp",
+    "cv",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Senior Embedded QA Engineer",
+   "company": "Everstar",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/381070/",
+   "level": "Senior",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "stm32",
+    "esp32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "schematics",
+    "scope",
+    "solder",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "GNC Engineer (Autonomy & Computer Vision)",
+   "company": "Everstar",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/381026/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "linux",
+    "control",
+    "dsp",
+    "cv",
+    "ml",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "UAV Systems Integration Engineer (Embedded / Robotics)UAV engineer",
+   "company": "БФ Україна назавжди",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/bf-ukraina-nazavzhdi/vacancies/381010/",
+   "level": "Не указан в названии",
+   "salary": "$3000–4800",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "rust",
+    "stm32",
+    "esp32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "wifi",
+    "lora",
+    "cellular",
+    "rf",
+    "gnss",
+    "mavlink",
+    "rtos",
+    "linux",
+    "kernel",
+    "uboot",
+    "ros",
+    "sensors",
+    "cv",
+    "ardupilot",
+    "crypto"
+   ]
+  },
+  {
+   "title": "Embedded Software Engineer (C/C++, STM32)",
+   "company": "NDA R&D",
+   "cities": "Софіївська Борщагівка",
+   "url": "https://jobs.dou.ua/companies/nda-r-and-d/vacancies/380951/",
+   "level": "Не указан в названии",
+   "salary": "$2000–3000",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "schematics",
+    "scope",
+    "solder",
+    "datasheet",
+    "sensors",
+    "git"
+   ]
+  },
+  {
+   "title": "Middle Embedded QA",
+   "company": "Svarock",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/svarock/vacancies/296987/",
+   "level": "Middle",
+   "salary": "",
+   "skills": [
+    "schematics"
+   ]
+  },
+  {
+   "title": "Integration Engineer (UAV, UGV Systems)",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/355935/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "lora",
+    "rf",
+    "control",
+    "cv"
+   ]
+  },
+  {
+   "title": "Test Technician / Технік з тестування електроніки",
+   "company": "Eleven",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/eleven/vacancies/376587/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "rf",
+    "schematics",
+    "pcb",
+    "scope",
+    "solder",
+    "datasheet"
+   ]
+  },
+  {
+   "title": "QA Engineer (Hardware/Embedded)",
+   "company": "Everstar",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/everstar/vacancies/380839/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "ethernet",
+    "rf",
+    "mqtt",
+    "rtos",
+    "zephyr",
+    "linux",
+    "schematics",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Сontrol Systems Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ, Львів",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/374165/",
+   "level": "Не указан в названии",
+   "salary": "$3000–7000",
+   "skills": [
+    "cpp",
+    "python",
+    "matlab",
+    "linux",
+    "ros",
+    "sensors",
+    "control",
+    "dsp",
+    "ml",
+    "ardupilot"
+   ]
+  },
+  {
+   "title": "Yocto Engineer / Embedded Linux Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ, віддалено",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/358627/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "bash",
+    "cortexm",
+    "linux",
+    "emblinux",
+    "kernel",
+    "uboot",
+    "drivers",
+    "crypto",
+    "git",
+    "cmake",
+    "gcc",
+    "cicd",
+    "ota"
+   ]
+  },
+  {
+   "title": "DSP engineer (Київ, Львів)",
+   "company": "D1",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/d1/vacancies/360965/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "cpp",
+    "python",
+    "matlab",
+    "rf",
+    "datasheet",
+    "dsp"
+   ]
+  },
+  {
+   "title": "Middle Embedded QA Engineer (Firmware)",
+   "company": "D1",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/d1/vacancies/380749/",
+   "level": "Middle",
+   "salary": "",
+   "skills": [
+    "python",
+    "uart",
+    "spi",
+    "i2c",
+    "ethernet",
+    "rf",
+    "tcpip",
+    "mqtt",
+    "linux",
+    "schematics",
+    "scope",
+    "datasheet",
+    "git"
+   ]
+  },
+  {
+   "title": "Senior FPGA Design Engineer",
+   "company": "Infineon Technologies",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/infineon-technologies/vacancies/349614/",
+   "level": "Senior",
+   "salary": "$2000–5000",
+   "skills": [
+    "c",
+    "python",
+    "hdl",
+    "scope"
+   ]
+  },
+  {
+   "title": "Firmware Engineer",
+   "company": "NDA Recruitment",
+   "cities": "Київ",
+   "url": "https://jobs.dou.ua/companies/nda-recruitment/vacancies/373876/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "c",
+    "python",
+    "bash",
+    "stm32",
+    "uart",
+    "spi",
+    "i2c",
+    "can",
+    "usb",
+    "rf",
+    "freertos",
+    "rtos",
+    "linux",
+    "schematics",
+    "pcb",
+    "datasheet",
+    "dsp",
+    "ardupilot",
+    "git"
+   ]
+  },
+  {
+   "title": "Linux Edge Systems Engineer",
+   "company": "NORDA Dynamics",
+   "cities": "Львів",
+   "url": "https://jobs.dou.ua/companies/norda-dynamics/vacancies/338337/",
+   "level": "Не указан в названии",
+   "salary": "",
+   "skills": [
+    "cpp",
+    "python",
+    "cortexm",
+    "sbc",
+    "jetson",
+    "uart",
+    "spi",
+    "i2c",
+    "mavlink",
+    "linux",
+    "emblinux",
+    "solder",
+    "cv",
+    "ai"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+/* Провода монтажных схем и карт выводов. Остальные цвета — переменные темы. */
+:root { --wr-red: #d0211c; --wr-blue: #1565d8; --wr-green: #1e8a3c; --wr-yellow: #a88400; --wr-purple: #8a2fc0; --wr-orange: #d95f00; --wr-brown: #7a4a2b; --wr-gray: #6f7a80; --wr-black: #111; --wr-on: #fff; }
+:root[data-theme=dark] { --wr-red: #ff6b61; --wr-blue: #5aa2ff; --wr-green: #4fcf75; --wr-yellow: #f2d24b; --wr-purple: #cf8cff; --wr-orange: #ff9d47; --wr-brown: #c89470; --wr-gray: #a3adb3; --wr-black: #f2f2f2; --wr-on: #000; }
+.wiring { margin: 40px 0; }
+.wiring h4 { margin: 32px 0 12px; font-family: var(--ui); }
+.wiring .fig { margin: 0 0 20px; }
+.wiring .fig svg { min-width: min(var(--w), 680px); }
+.wiring td:nth-child(4) { white-space: nowrap; }
+.wr-dot { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 50%; vertical-align: -1px; }
+:root:not([data-theme=dark]) .wr-dark { display: none; }
+.wr-t { fill: var(--text); font-family: var(--ui); }
+.wr-mut { fill: var(--muted); }
+.wr-num { fill: var(--wr-on); font-family: var(--ui); }
+.wr-over { paint-order: stroke; stroke: var(--card); stroke-width: 5px; stroke-linejoin: round; }
+.wr-board, .wr-bb { fill: var(--card); }
+.wr-mod { fill: var(--accent-soft); }
+.wr-free, .wr-hole { fill: var(--muted); opacity: .45; }
+.wr-rail { fill: none; stroke-width: 9; opacity: .16; }
+.wr-wire { fill: none; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+.wr-halo { fill: none; stroke: var(--bg); stroke-width: 5; stroke-linejoin: round; opacity: .8; }
+.wr-leg { fill: var(--bg); stroke: var(--text); stroke-width: 1.6; }
+.wr-lead { fill: none; stroke: var(--muted); stroke-width: 2; }
+.wr-part { fill: var(--bg); stroke: var(--text); stroke-width: 1.6; }
+.wr-line { fill: none; stroke: var(--text); stroke-width: 1.4; }
+.wr-band { fill: none; stroke: var(--text); stroke-width: 3.5; }
+.wr-s-red { stroke: var(--wr-red); } .wr-f-red { fill: var(--wr-red); } .wr-b-red { background: var(--wr-red); }
+.wr-s-blue { stroke: var(--wr-blue); } .wr-f-blue { fill: var(--wr-blue); } .wr-b-blue { background: var(--wr-blue); }
+.wr-s-green { stroke: var(--wr-green); } .wr-f-green { fill: var(--wr-green); } .wr-b-green { background: var(--wr-green); }
+.wr-s-yellow { stroke: var(--wr-yellow); } .wr-f-yellow { fill: var(--wr-yellow); } .wr-b-yellow { background: var(--wr-yellow); }
+.wr-s-purple { stroke: var(--wr-purple); } .wr-f-purple { fill: var(--wr-purple); } .wr-b-purple { background: var(--wr-purple); }
+.wr-s-orange { stroke: var(--wr-orange); } .wr-f-orange { fill: var(--wr-orange); } .wr-b-orange { background: var(--wr-orange); }
+.wr-s-brown { stroke: var(--wr-brown); } .wr-f-brown { fill: var(--wr-brown); } .wr-b-brown { background: var(--wr-brown); }
+.wr-s-gray { stroke: var(--wr-gray); } .wr-f-gray { fill: var(--wr-gray); } .wr-b-gray { background: var(--wr-gray); }
+.wr-s-black { stroke: var(--wr-black); } .wr-f-black { fill: var(--wr-black); } .wr-b-black { background: var(--wr-black); }
+/* Карта выводов */
+.w-pin-cols { display: grid; gap: 32px; align-items: start; }
+@media (min-width: 720px) { .w-pin-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .w-pin-info { position: sticky; top: 80px; } }
+.w-pin-map { min-width: 0; max-width: 380px; }
+.w-pin-map svg { display: block; width: 100%; height: auto; }
+.w-pin-board { fill: var(--bg); }
+.w-pin-name { font-size: 14px; font-weight: 700; fill: var(--text); }
+.w-pin { cursor: pointer; --c: var(--accent); }
+.w-pin-care { --c: var(--wr-orange); }
+.w-pin-stop { --c: var(--bad); }
+.w-pin text { font-size: 12px; fill: var(--text); }
+.w-pin-dot { fill: var(--c); }
+.w-pin-off { opacity: .22; }
+.w-pin-hit text { font-weight: 700; }
+.w-pin-cur { opacity: 1; }
+.w-pin-cur text { font-weight: 700; fill: var(--accent); }
+.w-pin-cur .w-pin-dot, .w-pin-same .w-pin-dot { stroke: var(--text); stroke-width: 2.5; }
+.w .w-pin:focus-visible { outline: none; }
+.w-pin:focus-visible .w-pin-dot { stroke: var(--text); stroke-width: 4; }
+.w-pin-info { display: grid; gap: 14px; min-width: 0; }
+.w-pin-info small { margin-left: 10px; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--muted); }
+.w-pin-info .w-hero small { font-size: 22px; }
+.w-pin-text { margin: 0; font-size: 15px; line-height: 1.5; }
+.w .w-pin-funcs { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; font: 14px var(--mono); }
+.w-pin-funcs li { margin: 0; }

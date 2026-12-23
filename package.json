@@ -1,0 +1,17 @@
+{
+  "name": "embedded-academy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs --serve",
+    "check": "node scripts/check-widgets.mjs && node scripts/check-widgets-3d.mjs && node scripts/check-wiring.mjs && node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.4",
+    "three": "^0.188.0"
+  }
+}

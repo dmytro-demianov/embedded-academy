@@ -1,0 +1,165 @@
+intellias~380860	Principal Embedded Software Engineer	Intellias	віддалено		c python asm cortexm uart spi i2c can adc timers dma irq rtos baremetal uboot drivers schematics scope datasheet crypto safety gdb cicd tests review ota	1	-1	5	0
+nda-recruitment~375736	QA Embedded Engineer	NDA Recruitment	Київ		c cpp python bash stm32 sbc uart spi i2c rf tcpip mavlink linux schematics ardupilot tests	0	-1	1	0
+14-okremii-polk-bpak~370641	Інженер-електронщик	1-й Окремий Центр БпС	Дніпропетровська область	від $1200	asm schematics pcb	0	-1	0	0
+fop-lavriv~372828	Embedded / Flight Software Engineer (Ada/SPARK інженер)	Lavriv, Sole Proprietor (Ukraine)	Івано-Франківськ		c cpp cortexm uart spi i2c can timers dma irq gnss drivers sensors control dsp safety gcc		-1	2	0
+fop-lavriv~372932	Інженер-розробник, Embedded-програміст (електроніка, мікроконтролери)	Lavriv, Sole Proprietor (Ukraine)	Київ		c cpp python stm32 avr pic uart spi i2c can adc timers ethernet lora cellular gnss freertos rtos uboot drivers pcb scope git ide ota	05	-1	3	1
+neros~353792	Senior Embedded Engineer	NEROS	Київ		c cpp python stm32 esp32 nrf pic nxp lora cv ardupilot	05	1	3	0
+nda-recruitment~383479	Systems/Embedded Linux Engineer	NDA Recruitment	Київ		cpp tcpip linux emblinux kernel uboot crypto gdb cicd tests ota oop		-1	5	0
+codeit~383462	Senior Autonomy Systems Integration Engineer	CodeIT	за кордоном, віддалено		can gnss ros sensors control	1	-1	0	0
+ajax-systems~383459	C++ Developer (Embedded)	Ajax Systems	Київ, Львів		cpp bash tcpip linux cv git cmake gdb		-1	4	0
+miltech-nda~338933	Інженер з розробки та тестування батарей	Miltech NDA	Київ		datasheet power sensors	0	-1	0	1
+tencore~383440	Embedded Developer (R&D)	TENCORE	Вишневе (Київська обл.)		c cpp python bash stm32 sbc uart spi i2c can rf tcpip linux emblinux kernel drivers datasheet sensors cv git cmake cicd docker	0	-1	0	1
+ajax-systems~383408	Embedded/Hardware Engineer (Automation NPI)	Ajax Systems	Київ		python sbc tcpip drivers pcb scope solder datasheet dsp cv git oop	5	-1	0	0
+tencore~364882	Embedded Developer (Software Team)	TENCORE	Вишневе (Київська обл.)		c cpp python bash stm32 sbc uart spi i2c can rf tcpip mavlink linux emblinux kernel drivers datasheet sensors cv git cmake cicd docker	0	0	0	1
+miltech-nda~347443	Embedded Developer	Miltech NDA	Київ		uart spi i2c can ethernet mavlink drivers sensors motors cv ardupilot	0	0	0	1
+427-i-okremii-polk-bezpilotnih-sistem-rarog~338044	Embedded Software Engineer	427-а окрема бригада безпілотних систем Рарог		$1200–1650	c python rust avr lora cellular linux schematics	06	2	0	0
+stellar-jet~368176	Embedded Linux Engineer	Stellar Jet	Київ		python bash sbc jetson linux emblinux drivers cv git cmake cicd	0	-1	3	1
+everstar~359165	Hardware Engineer (PCB)	Everstar	Київ		asm stm32 esp32 uart spi i2c can mipi drivers schematics pcb power sensors motors cv	0	-1	2	1
+n-ix~377088	Senior UAV Systems Engineer (#5925)	N-iX	Київ, Львів, Дніпро, Вінниця, Івано-Франківськ, Тернопіль, віддалено		c cpp python matlab jetson uart spi i2c can ethernet mqtt gnss mavlink rtos linux emblinux ros sensors control dsp cv ml ardupilot cicd docker tests	0237	3	4	0
+81-okrema-aeromobilna-slobozhanska-brigada-7-go-korpusu-shvidkogo-reaguvannya~364615	Програміст-електронщик	81 окрема аеромобільна Слобожанська бригада		$500–1250	c cpp python asm bash stm32 esp32 avr cortexm pic riscv uart spi i2c can usb adc timers dma irq ethernet ble wifi lora zigbee freertos rtos zephyr linux emblinux schematics scope git ide oop	0	-1	0	0
+81-okrema-aeromobilna-slobozhanska-brigada-7-go-korpusu-shvidkogo-reaguvannya~364614	Embedded-розробник	81 окрема аеромобільна Слобожанська бригада		$500–1250	c cpp python asm bash stm32 esp32 avr cortexm pic riscv sbc uart spi i2c can usb adc timers dma irq ethernet ble wifi lora zigbee freertos rtos zephyr linux emblinux drivers schematics scope sensors git gdb ide oop	06	-1	0	0
+nda-in-tech~375279	Embedded Engineer (C / UAV)	NDA (DefenceTech)	Київ		c python stm32 cortexm tcpip mavlink rtos scope cv ardupilot git gdb ide	0	2	0	1
+moodro~379867	Senior DSP Engineer	Moodro	Київ, віддалено		c cpp python matlab lora cellular rf linux dsp	0	-1	0	1
+gyrolab-electronics~348401	Embedded Engineer	Gyrolab Electronics	Київ		c cpp hdl stm32 spi i2c can rtos linux emblinux drivers schematics pcb scope solder sensors git	0	-1	1	1
+stellar-jet~378083	Lead Embedded Firmware Developer	Stellar Jet	Київ		c cpp stm32 sbc jetson uart spi i2c can irq mavlink rtos drivers sensors ardupilot	0	-1	4	1
+teletactica~383203	Embedded QA Engineer	Teletactica	за кордоном		rf linux emblinux	0	-1	1	0
+nda-recruitment~333285	Інженер з інтеграції систем зв’язку та відеопередачі (Embedded / Linux / UAV)	NDA Recruitment	Київ	$1500–3000	python sbc ethernet lora rf tcpip linux control cv ardupilot crypto	0	-1	1	1
+vyriy-drone~383183	Embedded / Ardupilot Engineer (R&D)	Vyriy Industries	Київ	$1800–4400	c cpp matlab uart i2c can gnss datasheet sensors control ardupilot	0	-1	2	1
+ajax-systems~336821	Senior Embedded Engineer (Malevich)	Ajax Systems	Київ, Львів		c python bash stm32 cortexm uart spi i2c rf mqtt freertos rtos baremetal linux emblinux scope power sensors cv review	2	-1	0	0
+d1~383164	Embedded QA Engineer	D1	Київ		rf schematics	0	-1	0	1
+d1~383155	Embedded Python Developer	D1	Київ		python sbc jetson uart spi i2c modbus mqtt linux ros cv ml	0	-1	2	1
+lemberg-solutions~368023	Embedded Linux Engineer	Lemberg Solutions	Львів		cpp python stm32 nxp sbc linux emblinux kernel		1	3	0
+fsc~362337	Embedded Інженер	ФСК	Київ	$1000–2000	c cpp python bash hdl uart spi i2c can usb ethernet rf tcpip linux datasheet	07	3	0	0
+ajax-systems~370709	Embedded/Hardware Engineer (QA Device)	Ajax Systems	Київ		c cpp stm32 cortexm schematics pcb cv git ide		-1	2	0
+everstar~364183	Tech Lead (Tablet)	Everstar	Київ		uart spi i2c usb mqtt linux schematics sensors	025	-1	3	0
+ajax-systems~376727	Senior Embedded Engineer (Malevіch)	Ajax Systems	Київ, Львів		c python bash stm32 cortexm uart spi i2c rf mqtt freertos rtos baremetal linux emblinux scope power cv review	2	-1	5	0
+frontline~369662	Senior Embedded developer (UAV)	Frontline Robotics	Київ		c cpp python bash stm32 avr uart spi i2c can usb tcpip freertos rtos linux schematics scope sensors motors control dsp ide	06	-1	0	1
+paidefence~376610	Embedded & Quality Lead of Manufacturing	Pai Defence	Київ		c stm32 esp32 rf linux emblinux pcb scope solder datasheet	0	-1	3	1
+nda-recruitment~326945	UAV Systems Engineer (RF & Video Links)	NDA Recruitment	Київ	$2000–3500	lora rf solder datasheet motors control cv ardupilot	0	3	0	1
+everstar~372557	Software Development Engineer in Test (Embedded Systems)	Everstar	Київ, Львів		c cpp python bash stm32 sbc uart spi i2c usb ble wifi lora linux scope datasheet git gdb cicd docker tests review oop ai	06	-1	0	1
+edgerun~383063	Firmware Engineer	Edgerun	Київ	$5000–7000	c esp32 can usb ble drivers power sensors motors control ml ota	0368	-1	0	0
+deftak~375419	Embedded Systems Engineer (R&D)	Deftak	Київ	$3000	cpp stm32 baremetal cmake review oop	0	-1	1	0
+eleven~383018	Middle Embedded QA Engineer (Firmware)	Eleven	Київ		python uart spi i2c ethernet rf tcpip mqtt linux schematics scope datasheet git	056	-1	2	1
+paidefence~372818	Embedded Support & Maintenance Engineer	Pai Defence	Київ		python bash stm32 esp32 sbc rf tcpip linux datasheet docker	07	2	1	0
+eleven~383003	Embedded QA Engineer	Eleven	Київ, Львів		schematics	056	-1	0	1
+warbirds-boiovi-ptahi-ukraini~382927	Computer Vision, Navigation RnD Engineer	Warbirds	Київ		cpp python mavlink linux emblinux datasheet sensors cv ardupilot git	0	2	0	1
+427-i-okremii-polk-bezpilotnih-sistem-rarog~370840	Embedded engineer / Розробник вбудованих систем для НРК	427-а окрема бригада безпілотних систем Рарог		$1100–2800	c cpp python stm32 esp32 nrf avr uart spi i2c can timers irq freertos rtos linux ros schematics scope datasheet sensors motors git	01256	-1	0	0
+nda-recruitment~382916	Device Pentest Engineer / Vulnerability Researcher (IoT, Embedded, RF)	NDA Recruitment	Київ		c cpp python asm cortexm riscv uart spi i2c ble wifi lora cellular rf mqtt gnss zigbee freertos rtos zephyr linux emblinux uboot scope solder datasheet dsp crypto gdb review ota	027	3	3	1
+vyriy-drone~382905	Embedded Linux Engineer (R&D)	Vyriy Industries	Київ	$1800–3500	cortexm sbc jetson soc uart spi i2c usb ethernet mipi linux emblinux uboot cv ardupilot crypto ota	0	-1	2	1
+gis-point-software~382901	Senior Computer Vision Engineer (Embedded Linux / NVIDIA Jetson)	GIS- Point Software	Львів, за кордоном, віддалено		cpp python jetson mavlink linux emblinux sensors cv ml ardupilot	0	-1	0	1
+gis-point-software~382897	Senior Computer Vision Engineer (Embedded Linux / NVIDIA Jetson)	GIS- Point Software	Львів, за кордоном, віддалено		cpp python jetson mavlink linux emblinux sensors cv ml ardupilot	0	-1	0	1
+arm-drones~366749	Embedded Engineer	Arm Drones	Хмельницький		c cpp python stm32 avr uart i2c can lora rf mqtt gnss schematics pcb solder datasheet sensors motors ardupilot	02	-1	0	1
+itexpert-recruitment-agency~382877	Embedded Engineer	ITExpert	Київ		rtos linux emblinux	0	-1	0	1
+warbirds-boiovi-ptahi-ukraini~372795	Control Systems R&D Engineer (UAV)	Warbirds	Київ		cpp python matlab sensors control tests	0156	-1	0	1
+lyut-fpv~366735	Інженер цифрової електроніки / Embedded програміст	Лють FPV	Київ		c cpp stm32 avr uart spi i2c adc timers dma drivers schematics pcb scope datasheet sensors git gcc gdb ide	05	-1	1	1
+lyut-fpv~354134	Middle Embedded Engineer	Лють FPV	Київ	$1300–2200	c cpp stm32 avr uart spi i2c usb adc timers dma irq modbus gnss mavlink rtos baremetal drivers schematics scope power sensors dsp gdb ide	05	-1	2	1
+thefourthlaw-ai~382785	Embedded Software Engineer	The Fourth Law	Київ		c cpp python rust bash stm32 cortexm sbc uart spi i2c can usb dma irq ethernet mipi mavlink freertos rtos zephyr baremetal linux emblinux drivers scope solder datasheet sensors cv ardupilot git gdb ide ota	06	3	2	1
+talanovyti-agency~364053	C++ Embedded Developer (MilTech)	talanovyti (recruitment agency)	Київ		cpp stm32 esp32 uart spi i2c timers gnss mavlink freertos rtos baremetal sensors control cv git cmake tests oop	0	-1	1	1
+nda-recruitment~379935	Firmware Engineer	NDA Recruitment	Київ, Львів		c rf drivers git	5	-1	2	1
+everstar~379921	DSP Engineer (Navigation & Radars)	Everstar	Київ		python hdl rf datasheet dsp	0	-1	0	1
+achilles_429brigade~332468	Програміст НРК	429 окрема бригада безпілотних систем «АХІЛЛЕС»		$1200–3000	linux	0	-1	0	0
+twist-robotics~382724	Autopilot R&D Engineer	Twist Robotics	Львів		cpp matlab control ardupilot	06	-1	2	1
+moodro~382713	DSP / Digital Communications Research Engineer	Moodro	Київ, віддалено		c cpp python matlab cellular rf dsp	07	-1	3	1
+swarmer~363833	Applications Lead	Swarmer	Київ, Львів		linux	016	-1	0	0
+nda-defence-tech-company~382664	Embedded Engineer	NDA (Defence Tech Company)	Львів		c cpp python bash stm32 sbc uart spi i2c can usb ethernet rf tcpip gnss mavlink rtos linux emblinux kernel drivers scope solder datasheet power sensors motors dsp git gdb review	0	-1	0	1
+everstar~379558	Embedded QA Engineer (Radars)	Everstar	Київ		c python stm32 cortexm timers irq mqtt schematics scope gdb ide cicd oop	02	-1	0	0
+stellar-jet~304425	Embedded C/C++ Developer	Stellar Jet	Київ		c cpp stm32 sbc jetson uart spi i2c can dma irq ethernet wifi mavlink sensors ardupilot cmake	0	2	4	1
+kray~360346	Embedded Engineer (ATE)	KRAY	Львів	$1000–1500	c cpp python stm32 esp32 sbc uart spi i2c adc timers linux emblinux schematics scope gdb ide	0	-1	0	0
+81-okrema-aeromobilna-slobozhanska-brigada-7-go-korpusu-shvidkogo-reaguvannya~364102	Embedded-розробник	81 окрема аеромобільна Слобожанська бригада		$500–1250	c cpp python asm bash stm32 esp32 avr cortexm pic riscv sbc uart spi i2c can usb adc timers dma irq ethernet ble wifi lora zigbee freertos rtos zephyr linux emblinux drivers schematics scope sensors git gdb ide oop	06	-1	0	0
+infineon-technologies~375854	Senior Embedded Firmware Engineer	Infineon Technologies	Львів		c asm cortexm spi can irq uboot drivers crypto		-1	5	0
+squad~382615	C Embedded Engineer	SQUAD	Київ, Львів, за кордоном, віддалено		c cortexm uart spi i2c can timers irq mqtt rtos baremetal drivers scope git cmake gcc gdb	2	2	4	0
+infineon-technologies~382611	Staff Embedded Software Engineer — Automotive	Infineon Technologies	Львів		c cortexm drivers safety tests	1	-1	3	0
+warbirds-boiovi-ptahi-ukraini~372800	Інженер з моделювання та валідації динаміки польоту БпЛА	Warbirds	Київ		cpp python matlab sensors motors ardupilot	0	-1	0	1
+airunit~382583	Middle Embedded UAV C++ Developer	AirUnit	Київ	$3300–5500	cpp python rf linux dsp	07	2	5	1
+tscafu~382579	Інженер з тестування вбудованих систем (військова служба)	ЦМТР			python bash jetson uart usb mipi tcpip mavlink linux emblinux kernel uboot datasheet cv crypto git cicd docker tests	06	-1	0	0
+hravity~382566	Embedded / Robotics Software Engineer (контракт або мобілізація)	HRAVITY	Київ		cpp python jetson uart can ethernet mavlink linux emblinux ros sensors ardupilot	06	-1	3	0
+uforce~382553	Senior Ardupilot/ Arduplane Engineer	UFORCE	Київ	$3500–5000	c cpp gnss sensors control ardupilot tests	06	-1	0	1
+kray~368458	Embedded Engineer	KRAY	Львів	$1000–1500	c cpp python stm32 esp32 uart spi i2c can usb adc timers dma irq modbus ble wifi rtos linux emblinux uboot schematics scope power gdb ide ota	0	-1	2	0
+d1~363178	DSP engineer (Київ, Львів)	D1	Київ		c cpp python matlab rf datasheet dsp	01	-1	0	1
+thefourthlaw-ai~375585	Control Engineer	The Fourth Law	Київ, Львів, Івано-Франківськ, віддалено		cpp python sensors control ardupilot	06	-1	0	1
+svarock~359585	Інженер з налаштування БПЛА (ArduPilot Engineer)	Svarock	Київ		c cpp matlab gnss sensors control ardupilot	0	-1	0	1
+moodro~354307	RF Engineer | Moodro Innovation Hub	Moodro	Київ		cpp python matlab stm32 sbc rf	0	-1	0	1
+nda-recruitment~379367	QA Engineer (Embedded Hardware)	NDA Recruitment	Київ		stm32 esp32 sbc uart spi i2c usb ethernet schematics scope solder datasheet cv		-1	0	0
+nda-recruitment~379369	Embedded Test Engineer (Senior / Middle)	NDA Recruitment	Київ		python stm32 uart spi i2c rf linux schematics scope datasheet	7	2	0	0
+nda-recruitment~379371	Embedded Test Engineer (Junior)	NDA Recruitment	Київ		python stm32 uart spi i2c rf linux schematics scope datasheet	7	2	0	0
+mobile-soft~382499	Embedded Engineer	Mobile Soft	Київ	від $1300	c cpp stm32 uart spi i2c can rtos drivers schematics pcb scope solder datasheet git		3	1	1
+eleven~382468	QA Engineer (Embedded)	Eleven	Львів		schematics	0	-1	0	1
+tscafu~382408	Embedded Audio Engineer	ЦМТР			c cpp python avr sbc jetson solder sensors git	0	-1	0	0
+association-of-ukrainian-defense-manufacturers~382401	Technical Support Engineer (UAV / БпЛА)	AUDM	Київ	$1350–1550	rf schematics solder	0	-1	0	1
+tscafu~382399	Інженер-розробник вбудованих систем на базі ОС Linux	ЦМТР			c cpp python bash nxp sbc jetson uart spi i2c can usb linux emblinux kernel uboot drivers schematics scope cv git	0	-1	0	0
+thefourthlaw-ai~382380	Senior/Middle FPGA Engineer :: R&D thermal cameras platform	The Fourth Law	Київ, Львів, Івано-Франківськ, віддалено		c cpp python hdl soc uart spi i2c dma ethernet mipi linux emblinux kernel drivers schematics scope datasheet sensors cv gdb	0	-1	2	1
+fire-point~348549	Embedded C/С++ Developer	Fire Point	Київ		c cpp stm32 sbc jetson uart spi i2c can dma irq ethernet wifi mavlink sensors ardupilot cmake	0	2	4	1
+fire-point~348575	Інженер з розробки антен	Fire Point	Київ		rf datasheet	07	-1	2	1
+fire-point~348552	FPGA Developer	Fire Point	Київ		hdl matlab rtos linux schematics pcb datasheet sensors dsp	0	-1	2	1
+thefourthlaw-ai~382273	Senior\Lead Linux Kernel Engineer	The Fourth Law	Київ		c cpp python bash sbc soc i2c mipi linux emblinux kernel drivers datasheet sensors cv	06	-1	0	1
+ai-armaments~382267	Embedded Systems & Electronics Engineer	AI Armaments	Київ, віддалено	від $2000	c cpp python pcb datasheet	015	1	5	0
+capgemini-engineering~382200	Senior C Engineer (Linux Kernel)	Capgemini Engineering	Київ, Львів, Одеса, Рівне, віддалено		c asm cortexm linux kernel drivers review	36	1	0	0
+everstar~378886	Baremetal Embeded Engineer	Everstar	Львів		c stm32 esp32 cortexm uart spi i2c rtos baremetal uboot scope dsp git	0	-1	3	0
+lyut-fpv~295680	Embedded engineer	Лють FPV	Київ		cpp python hdl stm32 ros sensors cv ml git docker review	05	-1	4	1
+bigtree108~382188	PLC Engineer (Allen-Bradley / Rockwell)	BigTree108	віддалено		ethernet modbus cv	05	2	0	0
+contra-drone~382176	Інженер-програміст (Embedded / C++) м. Чернівці	Contra Drone			c cpp python stm32 esp32 sbc jetson uart spi i2c can rtos linux ros sensors git		-1	0	0
+esper-bionics~382174	Embedded QA Engineer	Esper Bionics	Київ		python stm32 nrf uart spi i2c adc ble mqtt linux scope solder power sensors motors git gdb cicd tests ota	2368	-1	0	1
+incode~382087	FPGA Engineer (Trainee / Junior / Middle / Strong Middle)	InCode	віддалено		c cpp python hdl stm32 soc dma rf linux emblinux datasheet dsp git gcc review		-1	0	0
+everstar~378735	Embedded/C++ Software Developer	Everstar			cpp python uart spi adc dma baremetal linux drivers scope ardupilot git cmake oop	0	-1	0	0
+everstar~379195	Embedded Developer	Everstar			c python stm32 cortexm uart spi can tcpip freertos rtos zephyr linux emblinux schematics scope solder sensors ardupilot git cmake gdb	0	-1	0	0
+fop-lavriv~372827	Embedded / Flight Software Engineer (Ada/SPARK інженер)	Lavriv, Sole Proprietor (Ukraine)	Івано-Франківськ, віддалено		c cpp cortexm uart spi i2c can timers dma irq gnss drivers sensors control dsp safety gcc		-1	2	0
+sombra~378030	Senior Storage Software Engineer (Linux/C)	Sombra	Київ, Львів, Івано-Франківськ, за кордоном, віддалено		c mipi tcpip linux kernel drivers		-1	0	0
+thefourthlaw-ai~381995	Senior/Middle FPGA Engineer :: R&D thermal cameras platform	The Fourth Law	Київ		c cpp python hdl soc uart spi i2c dma ethernet mipi linux emblinux kernel drivers schematics scope datasheet sensors cv gdb	06	-1	2	1
+airlogix~370107	GNC (UAV)/Flight Control Engineer	Airlogix	Київ, Харків, Дніпро, Одеса, віддалено		cpp python matlab gnss ros sensors control dsp ardupilot tests	06	-1	0	1
+airlogix~340486	Embedded System Engineer (Linux)	Airlogix	Київ, Харків, Дніпро, Одеса, віддалено		c cpp esp32 avr sbc jetson uart spi i2c can rtos linux schematics datasheet tests	0	-1	3	1
+buntar-aerospace~366669	Embedded Engineer (UAV)	Buntar Aerospace	Київ		c cpp cortexm sbc jetson uart spi i2c can usb ethernet gnss mavlink linux emblinux ros datasheet sensors control cv ardupilot git cmake docker	0	-1	0	1
+oko-camera~280447	Інженер-розробник FPGA	Око Камера	Київ		hdl ethernet schematics datasheet sensors	0	-1	0	0
+miltech-nda~284806	Embedded developer	Miltech NDA	Київ		c cpp mavlink solder datasheet motors control cv git ide	07	-1	0	1
+miltech-nda~323723	Embedded-інженер AdruPilot	Miltech NDA	Київ		c cpp python stm32 mavlink linux datasheet sensors ardupilot git	0	-1	1	1
+miltech-nda~366959	Інженер з розробки та інтеграції БПЛА (ArduPilot)	Miltech NDA	Київ		cpp uart spi i2c can ethernet gnss mavlink solder datasheet sensors control cv ardupilot	0	-1	0	1
+miltech-nda~318734	ArduPlane Engineer (UAV)	Miltech NDA	Київ		c cpp python gnss sensors control dsp	0	-1	1	1
+itexpert-recruitment-agency~381845	Embedded Software Engineer	ITExpert	Київ		c cpp bash hdl cortexm soc uart spi i2c timers dma irq rf tcpip rtos baremetal linux drivers scope power gcc gdb ide	06	-1	0	1
+nda-recruitment~377452	QA\QC Embedded Hardware Engineer	NDA Recruitment	Київ		cpp python bash stm32 sbc uart spi i2c schematics scope datasheet gdb		-1	3	0
+warbirds-boiovi-ptahi-ukraini~333520	Manual QA Engineer (Embedded / UAV)	Warbirds	Київ		python sbc mqtt linux control	02	2	1	1
+nvo-sil-oboroni~381673	Embedded / Firmware Engineer (дрони, MCU, Raspberry Pi) — Middle / Senior	NGO Umbrella	Київ		c cpp python rust stm32 esp32 sbc jetson uart spi i2c can adc timers dma irq rf gnss mavlink freertos rtos zephyr baremetal linux emblinux kernel uboot drivers schematics pcb datasheet power sensors ardupilot crypto git cmake cicd tests	06	2	3	1
+nvo-sil-oboroni~381672	Software Engineer: системи управління та зв’язку (C2, Web + Embedded) — Middle / Senior	NGO Umbrella	Київ		cpp python rust sbc jetson rf tcpip mqtt mavlink linux ros datasheet cv crypto git cicd docker ota	067	0	3	1
+nda-recruitment~378458	Link Integration Engineer	NDA Recruitment	Київ		python lora rf tcpip linux datasheet cv crypto	0	3	3	1
+thefourthlaw-ai~381662	Embedded Integration Engineer	The Fourth Law	Київ		c python bash sbc uart i2c ethernet mipi mavlink linux emblinux schematics scope solder datasheet sensors cv ardupilot	06	-1	2	1
+frontline~376356	Інженер з робототехніĸи (UAV/UAS)	Frontline Robotics	Львів	$4000–6000	c cpp python matlab mavlink control ardupilot tests	0146	1	3	1
+code-and-care~381561	Software Engineering Lead	Code&Care	віддалено		ros sensors ardupilot	06	-1	8	0
+mobilunity~381537	Embedded Rust Engineer	Mobilunity	віддалено		rust cortexm riscv can irq ble cellular schematics scope power safety cicd tests review ai	45	0	4	0
+warbirds-boiovi-ptahi-ukraini~373743	Інженер-розробник електроніки (Hardware Engineer)	Warbirds	Київ		c cpp soc uart spi i2c can usb timers ethernet mipi rf linux emblinux kernel uboot schematics pcb solder datasheet power sensors cv	067	-1	0	1
+achilles_429brigade~334798	Інженер-програміст мікроконтролерів та мікрокомп’ютерів (ArduPilot, схемотехніка)	429 окрема бригада безпілотних систем «АХІЛЛЕС»		$500–2800	c cpp python stm32 esp32 sbc gnss mavlink schematics solder power sensors ardupilot	0	-1	0	0
+achilles_429brigade~339056	Embedded Software Engineer	429 окрема бригада безпілотних систем «АХІЛЛЕС»		$1200–2800	c cpp stm32 esp32 avr sbc jetson uart spi i2c can usb timers irq ethernet freertos rtos zephyr linux schematics pcb scope datasheet ardupilot git	06	2	1	0
+vector-capacity~355016	Embedded Systems Engineer	Vector Capacity	Луцьк		c cpp python stm32 esp32 uart spi i2c tcpip linux emblinux schematics scope solder datasheet power sensors	4	-1	0	1
+deviark~338137	Embedded Software Engineer (C language)	Deviark	Львів, Таллінн (Естонія), віддалено		c python uart i2c adc rtos baremetal drivers schematics power control git gdb review		2	4	0
+nda-recruitment~361992	Firmware Engineer	NDA Recruitment	Київ		c cpp python bash cortexm uart spi i2c can adc timers freertos rtos zephyr linux schematics pcb datasheet dsp git		-1	3	0
+elvatech~377179	Senior Embedded Engineer	Elvatech	Київ		c cpp nxp uart spi i2c can rtos baremetal schematics scope datasheet motors dsp gdb ide		-1	10	0
+airlogix~351958	Embedded Software Engineer (Київ)	Airlogix	Київ, Харків, Дніпро, Одеса		c cpp stm32 uart spi i2c can mavlink rtos schematics datasheet	0	-1	0	1
+aravia-embedded-technology~381416	Інженер-конструктор, 3D-візуалізатор	Aravia Embedded Technology	Київ			0	-1	0	1
+frontline~381402	Інженер-програміст C (мова)	Frontline Robotics	Київ		c uart spi can adc timers dsp cv	06	-1	0	1
+airlogix~356130	Embedded Software Engineer (Київ, гібрид)	Airlogix	Київ, Харків, Дніпро		c cpp stm32 uart spi i2c can rtos datasheet dsp	0	-1	0	1
+norda-dynamics~366456	Embedded / Electronics Engineer (Cameras, STM32, Edge Devices)	NORDA Dynamics	Львів		c cpp stm32 cortexm sbc jetson uart spi i2c can usb mipi mavlink linux kernel drivers schematics datasheet sensors control cv	06	-1	0	1
+kvertus~381319	Інженер-конструктор електротехніка/електроніка	Kvertus	Київ		uart can ethernet rf schematics pcb datasheet power	016	3	2	1
+drone-control~372391	Senior UAV Systems Engineer / Senior Embedded & UAV Systems Engineer	DroneControl	Київ		c cpp python cortexm sbc jetson uart spi i2c can usb ethernet gnss mavlink linux emblinux schematics scope datasheet sensors control cv ardupilot	06	-1	0	0
+lemberg-solutions~339094	Embedded Firmware Engineer	Lemberg Solutions	Львів		c cpp python cortexm sbc jetson uart spi i2c can ble wifi cellular mqtt gnss rtos baremetal schematics scope	2	2	4	0
+infozahyst~373982	Middle/Senior Embedded Engineer	Infozahyst	Київ		c cpp python asm hdl stm32 avr cortexm pic rf tcpip rtos linux emblinux kernel uboot schematics scope dsp git cmake gdb		-1	7	1
+bavovna-defence~366661	Software Engineer (Embedded C/C++)	Bavovna Defence	віддалено	$1500–4000	c cpp python hdl matlab stm32 rf datasheet dsp git	0	-1	0	0
+nda-recruitment~376275	Lead Engineer / Tech Lead / Головний конструктор	NDA Recruitment	Київ			0	-1	5	1
+nda-recruitment~376296	Senior Embedded QA Engineer	NDA Recruitment	Київ		python stm32 uart spi i2c rf linux scope datasheet tests	07	2	5	1
+intelic~376948	UAV Engineer (Інженер з інтеграції БПЛА)	Intelic	Київ		c python sbc jetson gnss mavlink control ardupilot	0	-1	0	0
+wowcube~381167	Senior Firmware Engineer	WowCube	віддалено	$5500–6500	c cpp python rust cortexm soc dma irq ble rf mqtt rtos drivers schematics scope datasheet power tests ai		-1	5	0
+air-3f~381155	Програміст мікроконтролерів (Embedded Developer)	Air3F	Київ		c cpp python stm32 esp32 avr cortexm pic riscv uart spi i2c can adc timers ble wifi lora zigbee rtos linux emblinux schematics scope sensors motors gdb	0	-1	2	0
+ajax-systems~381144	Embedded/Hardware Engineer	Ajax Systems	Київ, Львів		python sbc tcpip drivers pcb scope solder datasheet dsp cv git oop		-1	0	0
+vernius-systems~375567	Senior GNC Engineer / UAV Integration Lead	Vernius Systems	Київ	$6000–9000	c cpp mavlink sensors control dsp ardupilot tests	0	1	0	0
+norda-dynamics~374163	Інженер-програміст з авіоніки // Avionic software engineer	NORDA Dynamics	Львів		cpp python solder sensors control dsp cv ardupilot	06	-1	0	1
+everstar~381070	Senior Embedded QA Engineer	Everstar	Львів		c cpp python bash stm32 esp32 uart spi i2c can schematics scope solder datasheet	0	-1	4	1
+everstar~381026	GNC Engineer (Autonomy & Computer Vision)	Everstar	Київ		c cpp python matlab linux control dsp cv ml ardupilot	06	-1	0	1
+bf-ukraina-nazavzhdi~381010	UAV Systems Integration Engineer (Embedded / Robotics)UAV engineer	БФ Україна назавжди	Київ	$3000–4800	c cpp python rust stm32 esp32 uart spi i2c can wifi lora cellular rf gnss mavlink rtos linux kernel uboot ros sensors cv ardupilot crypto	06	-1	0	1
+nda-r-and-d~380951	Embedded Software Engineer (C/C++, STM32)	NDA R&D	Софіївська Борщагівка	$2000–3000	c cpp python stm32 uart spi i2c can schematics scope solder datasheet sensors git		-1	1	1
+svarock~296987	Middle Embedded QA	Svarock	Київ		schematics		-1	0	0
+nda-recruitment~355935	Integration Engineer (UAV, UGV Systems)	NDA Recruitment	Київ		lora rf control cv	0	3	0	1
+eleven~376587	Test Technician / Технік з тестування електроніки	Eleven	Київ		rf schematics pcb scope solder datasheet	056	-1	0	1
+everstar~380839	QA Engineer (Hardware/Embedded)	Everstar	Київ		sbc jetson uart spi i2c can ethernet rf mqtt rtos zephyr linux schematics ardupilot	026	-1	2	1
+nda-recruitment~374165	Сontrol Systems Engineer	NDA Recruitment	Київ, Львів	$3000–7000	cpp python matlab linux ros sensors control dsp ml ardupilot	6	-1	3	0
+nda-recruitment~358627	Yocto Engineer / Embedded Linux Engineer	NDA Recruitment	Київ, віддалено		c cpp python bash cortexm linux emblinux kernel uboot drivers crypto git cmake gcc cicd ota		-1	0	0
+d1~360965	DSP engineer (Київ, Львів)	D1	Київ		c cpp python matlab rf datasheet dsp	01	-1	0	1
+d1~380749	Middle Embedded QA Engineer (Firmware)	D1	Київ		python uart spi i2c ethernet rf tcpip mqtt linux schematics scope datasheet git	0	-1	1	1
+infineon-technologies~349614	Senior FPGA Design Engineer	Infineon Technologies	Львів	$2000–5000	c python hdl scope		-1	5	0
+nda-recruitment~373876	Firmware Engineer	NDA Recruitment	Київ		c python bash stm32 uart spi i2c can usb rf freertos rtos linux schematics pcb datasheet dsp ardupilot git	0	3	2	1
+norda-dynamics~338337	Linux Edge Systems Engineer	NORDA Dynamics	Львів		cpp python cortexm sbc jetson uart spi i2c mavlink linux emblinux solder cv ai	0	-1	0	1
