@@ -71,7 +71,7 @@ p.muted { max-width: 64ch }
 .side i, .no { font-style: normal; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums }
 .side small { font-size: 13px; font-weight: 400; padding-left: 8px; font-variant-numeric: tabular-nums } .side .i { width: 14px; height: 14px; color: var(--ok) }
 .side .tree ul { margin: 4px 0 20px 26px }
-.side .tree ul a { grid-template-columns: 38px minmax(0, 1fr) auto; font-size: 15px }
+.side .tree ul a { grid-template-columns: 3.2em minmax(0, 1fr) auto; font-size: 15px }
 .side [aria-current] i { color: var(--accent) }
 main { padding: 56px 48px 160px 40px; min-width: 0; max-width: 1240px }
 
